@@ -1,0 +1,213 @@
+# SeeitXY Monorepo .gitignore
+
+# Reference copies (not part of this project)
+SeeitRed/
+xyglasses_sdk/
+
+# =============================================================================
+# macOS
+# =============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# =============================================================================
+# iOS / Xcode
+# =============================================================================
+# Build generated
+build/
+DerivedData/
+*.xcarchive
+
+# Dependency directories
+Pods/
+Carthage/Build/
+*.xcworkspace
+!*.xcodeproj/project.xcworkspace/
+
+# Various settings
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods - but keep Podfile.lock
+# Pods/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code coverage
+*.gcno
+*.gcda
+*.gcov
+
+# =============================================================================
+# Android
+# =============================================================================
+# Gradle
+.gradle/
+**/build/
+!src/**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.externalNativeBuild/
+.cxx/
+
+# NDK
+obj/
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+eggs/
+*.egg-info/
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# =============================================================================
+# Node.js / React
+# =============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build output
+dist/
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Parcel cache
+.parcel-cache/
+
+# Vite
+*.local
+
+# =============================================================================
+# Codex
+# =============================================================================
+.codex/
+
+# =============================================================================
+# IDE / Editors
+# =============================================================================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains
+.idea/
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# Secrets & Credentials (NEVER COMMIT)
+# =============================================================================
+*.pem
+*.p12
+*.key
+*.keystore
+*.jks
+secrets/
+credentials/
+.env
+.env.*
+!.env.example
+
+# API Keys
+**/api_keys.json
+**/google-services.json
+**/GoogleService-Info.plist
+apps/ios/Shiro/Config/APIConfig.plist
+
+# =============================================================================
+# Build & Test Artifacts
+# =============================================================================
+*.log
+*.tmp
+*.temp
+*.bak
+coverage/
+test-results/
+.nyc_output/
+
+# =============================================================================
+# Binary Frameworks (use Git LFS instead)
+# =============================================================================
+# Note: Large binary frameworks should be tracked via Git LFS
+# See .gitattributes for LFS configuration

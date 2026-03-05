@@ -1,0 +1,17 @@
+# LiveKit Agents Framework
+livekit-agents>=1.2.0
+
+# LiveKit Plugins
+livekit-plugins-openai>=1.0.0      # OpenAI LLM
+livekit-plugins-deepgram>=1.0.0    # Deepgram STT
+livekit-plugins-silero>=1.0.0      # Voice Activity Detection (VAD)
+livekit-plugins-cartesia>=1.0.0    # Cartesia TTS (Sonic 3)
+livekit-plugins-turn-detector>=1.0.0  # Turn detection for interruption handling
+livekit-plugins-google>=1.4.0        # Gemini Live (vision + audio) — non-beta google.realtime
+
+# Pin livekit SDK to match livekit-agents 1.4.3 — prevents data channel breakage from drift
+livekit==1.1.2
+
+# Utilities
+python-dotenv>=1.0.0
+openai>=1.0.0  # For AsyncOpenAI client (GPT-4 Vision)

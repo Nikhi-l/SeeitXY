@@ -1,0 +1,54 @@
+name: Design System
+
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - 'apps/design-system/**'
+  pull_request:
+    branches: [main, develop]
+    paths:
+      - 'apps/design-system/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+          cache-dependency-path: apps/design-system/package-lock.json
+
+      - name: Install dependencies
+        run: |
+          cd apps/design-system
+          npm ci
+
+      - name: Lint
+        run: |
+          cd apps/design-system
+          npm run lint || echo "Lint script not found or failed"
+        continue-on-error: true
+
+      - name: Type check
+        run: |
+          cd apps/design-system
+          npm run typecheck || echo "Typecheck script not found"
+        continue-on-error: true
+
+      - name: Build
+        run: |
+          cd apps/design-system
+          npm run build
+
+      - name: Run tests
+        run: |
+          cd apps/design-system
+          npm test || echo "No tests found"
+        continue-on-error: true

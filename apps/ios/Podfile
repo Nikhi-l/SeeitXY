@@ -1,0 +1,38 @@
+# Podfile for SeeitXY iOS App
+# Smart wearables platform: XY K900 Glasses, Band, and Ring
+
+platform :ios, '15.0'
+
+target 'SeeitRed' do
+  use_frameworks!
+
+  # LiveKit SDK for voice agent integration (WebRTC)
+  pod 'LiveKitClient', '~> 2.0'
+
+  # FMDB - Required by band SDK for data persistence
+  pod 'FMDB'
+
+  # Vendor frameworks are in Frameworks/ folder:
+  # - VeepooBleSDK.framework (Band SDK - wrapped by ELBandSDK)
+  # - JL_BLEKit.framework (BLE utilities)
+  # - ZipZap.framework (Compression)
+  # - GRDFUSDK.framework (Firmware updates)
+  #
+  # XingYiGlassesSDK.framework (XY K900 SDK) is in ../../sdks/glasses/ios/Vendor/
+  # XYSDK.bundle (XY SDK resources) is in ../../sdks/glasses/ios/Vendor/
+  # CRPSmartRing.framework (Ring SDK - wrapped by ELRingSDK) is in sdks/ring/ios/Vendor/
+  #
+  # SDK Wrappers (Swift) are located at:
+  # - ../../sdks/glasses/ios/XYGlassesSDK/ (wraps XingYiGlassesSDK)
+  # - ../../sdks/band/ios/ELBandSDK/
+  # - ../../sdks/ring/ios/ELRingSDK/
+
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+    end
+  end
+end

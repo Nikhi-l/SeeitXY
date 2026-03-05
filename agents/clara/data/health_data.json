@@ -1,0 +1,32 @@
+{
+  "user_id": "demo_user",
+  "device": "smart_ring",
+  "readings": [
+    {
+      "date": "2025-01-04",
+      "heart_rate": {
+        "average": 72,
+        "min": 58,
+        "max": 95,
+        "resting": 58
+      },
+      "steps": {
+        "count": 4523,
+        "distance_miles": 2.1,
+        "goal": 10000
+      },
+      "sleep": {
+        "total_hours": 7.2,
+        "deep_sleep_hours": 1.5,
+        "rem_hours": 2.0,
+        "light_sleep_hours": 3.7,
+        "quality_score": 82
+      },
+      "oxygen_saturation": {
+        "average": 98,
+        "min": 96,
+        "max": 99
+      }
+    }
+  ]
+}

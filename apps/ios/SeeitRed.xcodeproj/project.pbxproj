@@ -1,0 +1,1073 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0554FD4DCF7A63EBFF27963D /* ProfileEditorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 831606FAE2012294190A6C47 /* ProfileEditorViewController.swift */; };
+		166A9E03C84F51393842042A /* RemindersViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A19D68C6BEDFCFDFD3F27A6 /* RemindersViewController.swift */; };
+		1C22696469E15570C0812D32 /* LiveChatPanelViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4FF3DE2B55A0E595F1D9D1 /* LiveChatPanelViewController.swift */; };
+		24F2DACF60E2E2D5D20A0769 /* ChatMediaStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C4EBC7F5E7F8C74436ABB7 /* ChatMediaStore.swift */; };
+		37EA4AF868D73D4CC0FDD20B /* AgentSelectorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 051AEE8A8948516BC50B4407 /* AgentSelectorViewController.swift */; };
+		4CEB18615C396976D018039B /* Pods_SeeitRed.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B5D6E3FE16D06F1FB255B851 /* Pods_SeeitRed.framework */; };
+		760D69932E9EE75A00FFE27F /* WiFiTransferManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 760D69922E9EE75A00FFE27F /* WiFiTransferManager.h */; };
+		760D69952E9EE76400FFE27F /* GlassesFrameworkTypes.h in Headers */ = {isa = PBXBuildFile; fileRef = 760D69942E9EE76400FFE27F /* GlassesFrameworkTypes.h */; };
+		760D69972E9EE77000FFE27F /* WiFiTransferManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 760D69962E9EE77000FFE27F /* WiFiTransferManager.m */; };
+		760D69992E9EEC0F00FFE27F /* DeviceStatusCheck.m in Sources */ = {isa = PBXBuildFile; fileRef = 760D69982E9EEC0F00FFE27F /* DeviceStatusCheck.m */; };
+		760D699B2E9EEC2F00FFE27F /* DeviceStatusCheck.h in Headers */ = {isa = PBXBuildFile; fileRef = 760D699A2E9EEC2F00FFE27F /* DeviceStatusCheck.h */; };
+		760D69A02E9EED2400FFE27F /* QCScanView.h in Headers */ = {isa = PBXBuildFile; fileRef = 760D699F2E9EED2400FFE27F /* QCScanView.h */; };
+		760D69A22E9EED3300FFE27F /* QCScanView.m in Sources */ = {isa = PBXBuildFile; fileRef = 760D69A12E9EED3300FFE27F /* QCScanView.m */; };
+		76D37946EF435B9892B48680 /* GlassesStatusViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9666AB7838127042DBDF815 /* GlassesStatusViewController.swift */; };
+		7DA5BF3B2F236F5600EF0DAB /* VeepooBleSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF3A2F236F5500EF0DAB /* VeepooBleSDK.framework */; };
+		7DA5BF3C2F236F5600EF0DAB /* VeepooBleSDK.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF3A2F236F5500EF0DAB /* VeepooBleSDK.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7DA5BF3D2F236F5700EF0DAB /* JL_BLEKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF3E2F236F5700EF0DAB /* JL_BLEKit.framework */; };
+		7DA5BF3F2F236F5700EF0DAB /* JL_BLEKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF3E2F236F5700EF0DAB /* JL_BLEKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7DA5BF402F236F5800EF0DAB /* ZipZap.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF412F236F5800EF0DAB /* ZipZap.framework */; };
+		7DA5BF422F236F5800EF0DAB /* ZipZap.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF412F236F5800EF0DAB /* ZipZap.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7DA5BF432F236F5900EF0DAB /* ABParTool.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF442F236F5900EF0DAB /* ABParTool.framework */; };
+		7DA5BF452F236F5900EF0DAB /* ABParTool.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF442F236F5900EF0DAB /* ABParTool.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7DA5BF462F236F5A00EF0DAB /* DFUnits.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF472F236F5A00EF0DAB /* DFUnits.framework */; };
+		7DA5BF482F236F5A00EF0DAB /* DFUnits.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF472F236F5A00EF0DAB /* DFUnits.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7DA5BF492F236F5B00EF0DAB /* GRDFUSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF4A2F236F5B00EF0DAB /* GRDFUSDK.framework */; };
+		7DA5BF4B2F236F5B00EF0DAB /* GRDFUSDK.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF4A2F236F5B00EF0DAB /* GRDFUSDK.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7DA5BF4C2F236F5C00EF0DAB /* JLDialUnit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF4D2F236F5C00EF0DAB /* JLDialUnit.framework */; };
+		7DA5BF4E2F236F5C00EF0DAB /* JLDialUnit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7DA5BF4D2F236F5C00EF0DAB /* JLDialUnit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7DA5BF7F2F2370F000EF0DAB /* SleepDetailViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF782F2370F000EF0DAB /* SleepDetailViewController.h */; };
+		7DA5BF802F2370F000EF0DAB /* BloodAnalysisViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF6C2F2370F000EF0DAB /* BloodAnalysisViewController.h */; };
+		7DA5BF812F2370F000EF0DAB /* BodyCompositionViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF6E2F2370F000EF0DAB /* BodyCompositionViewController.h */; };
+		7DA5BF822F2370F000EF0DAB /* RingViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF762F2370F000EF0DAB /* RingViewController.h */; };
+		7DA5BF832F2370F000EF0DAB /* RawSensorViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF742F2370F000EF0DAB /* RawSensorViewController.h */; };
+		7DA5BF842F2370F000EF0DAB /* WearableDeviceManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF7A2F2370F000EF0DAB /* WearableDeviceManager.h */; };
+		7DA5BF852F2370F000EF0DAB /* BandViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF6A2F2370F000EF0DAB /* BandViewController.h */; };
+		7DA5BF862F2370F000EF0DAB /* HealthMetricCardView.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF722F2370F000EF0DAB /* HealthMetricCardView.h */; };
+		7DA5BF872F2370F000EF0DAB /* WearableScanViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF7C2F2370F000EF0DAB /* WearableScanViewController.h */; };
+		7DA5BF882F2370F000EF0DAB /* ECGViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BF702F2370F000EF0DAB /* ECGViewController.h */; };
+		7DA5BF892F2370F000EF0DAB /* RawSensorViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF752F2370F000EF0DAB /* RawSensorViewController.m */; };
+		7DA5BF8A2F2370F000EF0DAB /* SleepDetailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF792F2370F000EF0DAB /* SleepDetailViewController.m */; };
+		7DA5BF8B2F2370F000EF0DAB /* ECGViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF712F2370F000EF0DAB /* ECGViewController.m */; };
+		7DA5BF8C2F2370F000EF0DAB /* BandViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF6B2F2370F000EF0DAB /* BandViewController.m */; };
+		7DA5BF8D2F2370F000EF0DAB /* WearableScanViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF7D2F2370F000EF0DAB /* WearableScanViewController.m */; };
+		7DA5BF8E2F2370F000EF0DAB /* HealthMetricCardView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF732F2370F000EF0DAB /* HealthMetricCardView.m */; };
+		7DA5BF8F2F2370F000EF0DAB /* WearableDeviceManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF7B2F2370F000EF0DAB /* WearableDeviceManager.m */; };
+		7DA5BF902F2370F000EF0DAB /* BodyCompositionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF6F2F2370F000EF0DAB /* BodyCompositionViewController.m */; };
+		7DA5BF912F2370F000EF0DAB /* BloodAnalysisViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF6D2F2370F000EF0DAB /* BloodAnalysisViewController.m */; };
+		7DA5BF922F2370F000EF0DAB /* RingViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BF772F2370F000EF0DAB /* RingViewController.m */; };
+		7DA5BFC12F2766B300EF0DAB /* LiquidGlassView.h in Headers */ = {isa = PBXBuildFile; fileRef = 7DA5BFBF2F2766B300EF0DAB /* LiquidGlassView.h */; };
+		7DA5BFC22F2766B300EF0DAB /* LiquidGlassView.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DA5BFC02F2766B300EF0DAB /* LiquidGlassView.m */; };
+		AA1313852E2F904500B03938 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = AA1313782E2F904500B03938 /* AppDelegate.m */; };
+		AA1313862E2F904500B03938 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = AA13137D2E2F904500B03938 /* main.m */; };
+		AA1313882E2F904500B03938 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = AA1313832E2F904500B03938 /* ViewController.m */; };
+		AA1313892E2F904500B03938 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA1313792E2F904500B03938 /* Assets.xcassets */; };
+		AA13138B2E2F904500B03938 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA13137C2E2F904500B03938 /* LaunchScreen.storyboard */; };
+		AA1313BC2E2F9E9800B03938 /* QCCentralManager.m in Sources */ = {isa = PBXBuildFile; fileRef = AA1313BB2E2F9E9800B03938 /* QCCentralManager.m */; };
+		AA13172A2E31290900B03938 /* ../../sdks/glasses/ios/Vendor/QCSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA1317282E3128F300B03938 /* ../../sdks/glasses/ios/Vendor/QCSDK.framework */; };
+		AA13172B2E31290900B03938 /* ../../sdks/glasses/ios/Vendor/QCSDK.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = AA1317282E3128F300B03938 /* ../../sdks/glasses/ios/Vendor/QCSDK.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		AA3B780F12F5BF4117A50E15E /* GlassesWiFiHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = AA3F9EECA526B44F57816A70E /* GlassesWiFiHandler.m */; };
+		AA3B780F42F5BF4117A50E15E /* GlassesWiFiHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = AA3B780F02F5BF4117A50E15E /* GlassesWiFiHandler.h */; };
+		AA7777032E99ABCD00B03938 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = AA7777022E99ABCD00B03938 /* SceneDelegate.m */; };
+		AA7777042E99ACCC00B03938 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA7777052E99ACCC00B03938 /* CoreLocation.framework */; };
+		AA9999A22E40000000B03938 /* GlassesMediaDownloader.m in Sources */ = {isa = PBXBuildFile; fileRef = AA9999A12E40000000B03938 /* GlassesMediaDownloader.m */; };
+		B68BAD9DCB64F526A93E04CB /* CourseDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE0977BA63166C9D294CBE9E /* CourseDetailViewController.swift */; };
+		BB9E74E1FE /* MediaGalleryViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = BB48D45A88 /* MediaGalleryViewController.m */; };
+		BC0A7B15303C75AF2E8D80E5 /* SeeitPagingContainerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3888D369F85D14B7D8F86E /* SeeitPagingContainerViewController.swift */; };
+		CA2000012F30000000000001 /* ChatModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000012F30000000000001 /* ChatModels.swift */; };
+		CA2000022F30000000000001 /* ChatStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000022F30000000000001 /* ChatStore.swift */; };
+		CA2000032F30000000000001 /* ChatListDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000032F30000000000001 /* ChatListDataSource.swift */; };
+		CA2000042F30000000000001 /* ChatMessageCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000042F30000000000001 /* ChatMessageCell.swift */; };
+		CA2000052F30000000000001 /* ChatComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000052F30000000000001 /* ChatComposerView.swift */; };
+		CA2000062F30000000000001 /* KeyboardSyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000062F30000000000001 /* KeyboardSyncCoordinator.swift */; };
+		CA2000072F30000000000001 /* OpenAITextChatService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000072F30000000000001 /* OpenAITextChatService.swift */; };
+		CA2000082F30000000000001 /* TypedChatController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000082F30000000000001 /* TypedChatController.swift */; };
+		CA2000092F30000000000001 /* ClaraChatHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA1000092F30000000000001 /* ClaraChatHeaderView.swift */; };
+		CA20000A2F30000000000001 /* ChatSessionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA10000A2F30000000000001 /* ChatSessionsViewController.swift */; };
+		CA20000B2F30000000000001 /* ClaraChatViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA10000B2F30000000000001 /* ClaraChatViewController.swift */; };
+		CA20000C2F30000000000001 /* APIConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA10000C2F30000000000001 /* APIConfig.swift */; };
+		CC1111AB2EAE000000000001 /* HomeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = CC1111AA2EAE000000000002 /* HomeViewController.m */; };
+		CC1111AC2EAE000000000001 /* HomeViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = CC1111AA2EAE000000000001 /* HomeViewController.h */; };
+		CC2222AB2EAE000000000001 /* AppTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = CC2222AA2EAE000000000002 /* AppTheme.m */; };
+		CC2222AC2EAE000000000001 /* AppTheme.h in Headers */ = {isa = PBXBuildFile; fileRef = CC2222AA2EAE000000000001 /* AppTheme.h */; };
+		D09D06D20CE0DD3EBBA99094 /* RewardsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6D537036BE191E286F3ED5 /* RewardsViewController.swift */; };
+		DB1000012F40000000000001 /* SeeitRedTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000012F40000000000001 /* SeeitRedTheme.swift */; };
+		DB1000022F40000000000001 /* ClaraOrbView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000022F40000000000001 /* ClaraOrbView.swift */; };
+		DB1000032F40000000000001 /* RainbowWaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000032F40000000000001 /* RainbowWaveformView.swift */; };
+		DB1000042F40000000000001 /* RewardManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000042F40000000000001 /* RewardManager.swift */; };
+		DB1000052F40000000000001 /* VoiceSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000052F40000000000001 /* VoiceSessionManager.swift */; };
+		DB1000062F40000000000001 /* VoiceHomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000062F40000000000001 /* VoiceHomeViewController.swift */; };
+		DB1000072F40000000000001 /* OnboardingPageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000072F40000000000001 /* OnboardingPageViewController.swift */; };
+		DB1000082F40000000000001 /* WelcomePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000082F40000000000001 /* WelcomePage.swift */; };
+		DB1000092F40000000000001 /* MeetClaraPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000092F40000000000001 /* MeetClaraPage.swift */; };
+		DB10000A2F40000000000001 /* GlassesFeaturesPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA10000A2F40000000000001 /* GlassesFeaturesPage.swift */; };
+		DB10000B2F40000000000001 /* ControlsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA10000B2F40000000000001 /* ControlsPage.swift */; };
+		DB10000C2F40000000000001 /* ParentSetupPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA10000C2F40000000000001 /* ParentSetupPage.swift */; };
+		DB10000D2F40000000000001 /* SeeitChatHistoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA10000D2F40000000000001 /* SeeitChatHistoryViewController.swift */; };
+		DB10000E2F40000000000001 /* SeeitChatDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA10000E2F40000000000001 /* SeeitChatDetailViewController.swift */; };
+		DB10000F2F40000000000001 /* SeeitSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA10000F2F40000000000001 /* SeeitSettingsViewController.swift */; };
+		DB1000102F40000000000001 /* ParentalControlsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1000102F40000000000001 /* ParentalControlsViewController.swift */; };
+		DB2000012F50000000000001 /* HexTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA2000012F50000000000001 /* HexTabBar.swift */; };
+		DB2000022F50000000000001 /* TasksMatrixViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA2000022F50000000000001 /* TasksMatrixViewController.swift */; };
+		DD1111012EBF000000000001 /* ChatMessage.m in Sources */ = {isa = PBXBuildFile; fileRef = DD1111002EBF000000000002 /* ChatMessage.m */; };
+		DD1111022EBF000000000001 /* ChatMessage.h in Headers */ = {isa = PBXBuildFile; fileRef = DD1111002EBF000000000001 /* ChatMessage.h */; };
+		DD2222012EBF000000000001 /* OpenAIRealtimeManager.m in Sources */ = {isa = PBXBuildFile; fileRef = DD2222002EBF000000000002 /* OpenAIRealtimeManager.m */; };
+		DD2222022EBF000000000001 /* OpenAIRealtimeManager.h in Headers */ = {isa = PBXBuildFile; fileRef = DD2222002EBF000000000001 /* OpenAIRealtimeManager.h */; };
+		DD3333012EBF000000000001 /* AudioCaptureManager.m in Sources */ = {isa = PBXBuildFile; fileRef = DD3333002EBF000000000002 /* AudioCaptureManager.m */; };
+		DD3333022EBF000000000001 /* AudioCaptureManager.h in Headers */ = {isa = PBXBuildFile; fileRef = DD3333002EBF000000000001 /* AudioCaptureManager.h */; };
+		DD4444012EBF000000000001 /* AudioPlaybackManager.m in Sources */ = {isa = PBXBuildFile; fileRef = DD4444002EBF000000000002 /* AudioPlaybackManager.m */; };
+		DD4444022EBF000000000001 /* AudioPlaybackManager.h in Headers */ = {isa = PBXBuildFile; fileRef = DD4444002EBF000000000001 /* AudioPlaybackManager.h */; };
+		EE5555012EBF000000000001 /* LiveKitVoiceSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE5555002EBF000000000001 /* LiveKitVoiceSession.swift */; };
+		FACBF48366B8508E3428834B /* UpgradePopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B64F36A4F019788A257EDA7 /* UpgradePopupViewController.swift */; };
+		FF1111012EC0000000000001 /* ShiroViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = FF1111002EC0000000000002 /* ShiroViewController.m */; };
+		FF1111022EC0000000000001 /* ShiroViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = FF1111002EC0000000000001 /* ShiroViewController.h */; };
+		FF2222012EC0000000000001 /* SettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = FF2222002EC0000000000002 /* SettingsViewController.m */; };
+		FF2222022EC0000000000001 /* SettingsViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = FF2222002EC0000000000001 /* SettingsViewController.h */; };
+		FF3333012EC0000000000001 /* WaveformView.m in Sources */ = {isa = PBXBuildFile; fileRef = FF3333002EC0000000000002 /* WaveformView.m */; };
+		FF3333022EC0000000000001 /* WaveformView.h in Headers */ = {isa = PBXBuildFile; fileRef = FF3333002EC0000000000001 /* WaveformView.h */; };
+		GG1111012EBF000000000001 /* VoiceProviderConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = GG1111002EBF000000000001 /* VoiceProviderConfig.swift */; };
+		HH2222012EC1000000000001 /* MedicationScheduleViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = HH2222002EC1000000000002 /* MedicationScheduleViewController.m */; };
+		HH2222022EC1000000000001 /* MedicationScheduleViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = HH2222002EC1000000000001 /* MedicationScheduleViewController.h */; };
+		HH3333012EC1000000000001 /* MedicationLogsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = HH3333002EC1000000000002 /* MedicationLogsViewController.m */; };
+		HH3333022EC1000000000001 /* MedicationLogsViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = HH3333002EC1000000000001 /* MedicationLogsViewController.h */; };
+		II1111012EC1000000000001 /* AccountViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = II1111002EC1000000000002 /* AccountViewController.m */; };
+		II1111022EC1000000000001 /* AccountViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = II1111002EC1000000000001 /* AccountViewController.h */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AA13172C2E31290A00B03938 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				AA13172B2E31290900B03938 /* ../../sdks/glasses/ios/Vendor/QCSDK.framework in Embed Frameworks */,
+				7DA5BF3C2F236F5600EF0DAB /* VeepooBleSDK.framework in Embed Frameworks */,
+				7DA5BF3F2F236F5700EF0DAB /* JL_BLEKit.framework in Embed Frameworks */,
+				7DA5BF422F236F5800EF0DAB /* ZipZap.framework in Embed Frameworks */,
+				7DA5BF452F236F5900EF0DAB /* ABParTool.framework in Embed Frameworks */,
+				7DA5BF482F236F5A00EF0DAB /* DFUnits.framework in Embed Frameworks */,
+				7DA5BF4B2F236F5B00EF0DAB /* GRDFUSDK.framework in Embed Frameworks */,
+				7DA5BF4E2F236F5C00EF0DAB /* JLDialUnit.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		051AEE8A8948516BC50B4407 /* AgentSelectorViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AgentSelectorViewController.swift; sourceTree = "<group>"; };
+		08C4EBC7F5E7F8C74436ABB7 /* ChatMediaStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChatMediaStore.swift; sourceTree = "<group>"; };
+		0E31DE684A9B42129495B3DB /* LiquidGlassTabBar.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LiquidGlassTabBar.m; sourceTree = "<group>"; };
+		15D97BE2511BC7FA579CC006 /* Pods-SeeitRed.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SeeitRed.debug.xcconfig"; path = "Target Support Files/Pods-SeeitRed/Pods-SeeitRed.debug.xcconfig"; sourceTree = "<group>"; };
+		1D3888D369F85D14B7D8F86E /* SeeitPagingContainerViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SeeitPagingContainerViewController.swift; sourceTree = "<group>"; };
+		1F6D537036BE191E286F3ED5 /* RewardsViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RewardsViewController.swift; sourceTree = "<group>"; };
+		365762FED1B8435D845770C1 /* LiquidGlassTabBar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LiquidGlassTabBar.h; sourceTree = "<group>"; };
+		3B64F36A4F019788A257EDA7 /* UpgradePopupViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UpgradePopupViewController.swift; sourceTree = "<group>"; };
+		6A19D68C6BEDFCFDFD3F27A6 /* RemindersViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RemindersViewController.swift; sourceTree = "<group>"; };
+		760D69922E9EE75A00FFE27F /* WiFiTransferManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WiFiTransferManager.h; sourceTree = "<group>"; };
+		760D69942E9EE76400FFE27F /* GlassesFrameworkTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GlassesFrameworkTypes.h; sourceTree = "<group>"; };
+		760D69962E9EE77000FFE27F /* WiFiTransferManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WiFiTransferManager.m; sourceTree = "<group>"; };
+		760D69982E9EEC0F00FFE27F /* DeviceStatusCheck.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DeviceStatusCheck.m; sourceTree = "<group>"; };
+		760D699A2E9EEC2F00FFE27F /* DeviceStatusCheck.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DeviceStatusCheck.h; sourceTree = "<group>"; };
+		760D699F2E9EED2400FFE27F /* QCScanView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QCScanView.h; sourceTree = "<group>"; };
+		760D69A12E9EED3300FFE27F /* QCScanView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = QCScanView.m; sourceTree = "<group>"; };
+		76BE5E782E847A3E008B17F4 /* SeeitRed.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SeeitRed.entitlements; sourceTree = "<group>"; };
+		7DA4799610101335CD5F57D3 /* Pods-SeeitRed.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SeeitRed.release.xcconfig"; path = "Target Support Files/Pods-SeeitRed/Pods-SeeitRed.release.xcconfig"; sourceTree = "<group>"; };
+		7DA5BF3A2F236F5500EF0DAB /* VeepooBleSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VeepooBleSDK.framework; path = Frameworks/VeepooBleSDK.framework; sourceTree = "<group>"; };
+		7DA5BF3E2F236F5700EF0DAB /* JL_BLEKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JL_BLEKit.framework; path = Frameworks/JL_BLEKit.framework; sourceTree = "<group>"; };
+		7DA5BF412F236F5800EF0DAB /* ZipZap.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ZipZap.framework; path = Frameworks/ZipZap.framework; sourceTree = "<group>"; };
+		7DA5BF442F236F5900EF0DAB /* ABParTool.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ABParTool.framework; path = Frameworks/ABParTool.framework; sourceTree = "<group>"; };
+		7DA5BF472F236F5A00EF0DAB /* DFUnits.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DFUnits.framework; path = Frameworks/DFUnits.framework; sourceTree = "<group>"; };
+		7DA5BF4A2F236F5B00EF0DAB /* GRDFUSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GRDFUSDK.framework; path = Frameworks/GRDFUSDK.framework; sourceTree = "<group>"; };
+		7DA5BF4D2F236F5C00EF0DAB /* JLDialUnit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JLDialUnit.framework; path = Frameworks/JLDialUnit.framework; sourceTree = "<group>"; };
+		7DA5BF6A2F2370F000EF0DAB /* BandViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BandViewController.h; sourceTree = "<group>"; };
+		7DA5BF6B2F2370F000EF0DAB /* BandViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BandViewController.m; sourceTree = "<group>"; };
+		7DA5BF6C2F2370F000EF0DAB /* BloodAnalysisViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BloodAnalysisViewController.h; sourceTree = "<group>"; };
+		7DA5BF6D2F2370F000EF0DAB /* BloodAnalysisViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BloodAnalysisViewController.m; sourceTree = "<group>"; };
+		7DA5BF6E2F2370F000EF0DAB /* BodyCompositionViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BodyCompositionViewController.h; sourceTree = "<group>"; };
+		7DA5BF6F2F2370F000EF0DAB /* BodyCompositionViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BodyCompositionViewController.m; sourceTree = "<group>"; };
+		7DA5BF702F2370F000EF0DAB /* ECGViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ECGViewController.h; sourceTree = "<group>"; };
+		7DA5BF712F2370F000EF0DAB /* ECGViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ECGViewController.m; sourceTree = "<group>"; };
+		7DA5BF722F2370F000EF0DAB /* HealthMetricCardView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HealthMetricCardView.h; sourceTree = "<group>"; };
+		7DA5BF732F2370F000EF0DAB /* HealthMetricCardView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HealthMetricCardView.m; sourceTree = "<group>"; };
+		7DA5BF742F2370F000EF0DAB /* RawSensorViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RawSensorViewController.h; sourceTree = "<group>"; };
+		7DA5BF752F2370F000EF0DAB /* RawSensorViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RawSensorViewController.m; sourceTree = "<group>"; };
+		7DA5BF762F2370F000EF0DAB /* RingViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RingViewController.h; sourceTree = "<group>"; };
+		7DA5BF772F2370F000EF0DAB /* RingViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RingViewController.m; sourceTree = "<group>"; };
+		7DA5BF782F2370F000EF0DAB /* SleepDetailViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SleepDetailViewController.h; sourceTree = "<group>"; };
+		7DA5BF792F2370F000EF0DAB /* SleepDetailViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SleepDetailViewController.m; sourceTree = "<group>"; };
+		7DA5BF7A2F2370F000EF0DAB /* WearableDeviceManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WearableDeviceManager.h; sourceTree = "<group>"; };
+		7DA5BF7B2F2370F000EF0DAB /* WearableDeviceManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WearableDeviceManager.m; sourceTree = "<group>"; };
+		7DA5BF7C2F2370F000EF0DAB /* WearableScanViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WearableScanViewController.h; sourceTree = "<group>"; };
+		7DA5BF7D2F2370F000EF0DAB /* WearableScanViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WearableScanViewController.m; sourceTree = "<group>"; };
+		7DA5BFBF2F2766B300EF0DAB /* LiquidGlassView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LiquidGlassView.h; sourceTree = "<group>"; };
+		7DA5BFC02F2766B300EF0DAB /* LiquidGlassView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LiquidGlassView.m; sourceTree = "<group>"; };
+		8049065A82DE4DCA9A8A7F26 /* OnboardingViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OnboardingViewController.m; sourceTree = "<group>"; };
+		831606FAE2012294190A6C47 /* ProfileEditorViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProfileEditorViewController.swift; sourceTree = "<group>"; };
+		AA1313572E2F903500B03938 /* SeeitRed.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SeeitRed.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA1313772E2F904500B03938 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		AA1313782E2F904500B03938 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		AA1313792E2F904500B03938 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA13137A2E2F904500B03938 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA13137B2E2F904500B03938 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AA13137D2E2F904500B03938 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		AA1313822E2F904500B03938 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		AA1313832E2F904500B03938 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		AA13138E2E2F915600B03938 /* QCSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = QCSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA1313BA2E2F9E9800B03938 /* QCCentralManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QCCentralManager.h; sourceTree = "<group>"; };
+		AA1313BB2E2F9E9800B03938 /* QCCentralManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = QCCentralManager.m; sourceTree = "<group>"; };
+		AA1317282E3128F300B03938 /* ../../sdks/glasses/ios/Vendor/QCSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = ../../sdks/glasses/ios/Vendor/QCSDK.framework; sourceTree = SOURCE_ROOT; };
+		AA3B780F02F5BF4117A50E15E /* GlassesWiFiHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GlassesWiFiHandler.h; sourceTree = "<group>"; };
+		AA3F9EECA526B44F57816A70E /* GlassesWiFiHandler.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GlassesWiFiHandler.m; sourceTree = "<group>"; };
+		AA7777012E99ABCD00B03938 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		AA7777022E99ABCD00B03938 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		AA7777052E99ACCC00B03938 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		AA9999A02E40000000B03938 /* GlassesMediaDownloader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GlassesMediaDownloader.h; sourceTree = "<group>"; };
+		AA9999A12E40000000B03938 /* GlassesMediaDownloader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GlassesMediaDownloader.m; sourceTree = "<group>"; };
+		B5D6E3FE16D06F1FB255B851 /* Pods_SeeitRed.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SeeitRed.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB48D45A88 /* MediaGalleryViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MediaGalleryViewController.m; sourceTree = "<group>"; };
+		BBEA4D0FAD /* MediaGalleryViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MediaGalleryViewController.h; sourceTree = "<group>"; };
+		CA1000012F30000000000001 /* ChatModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatModels.swift; sourceTree = "<group>"; };
+		CA1000022F30000000000001 /* ChatStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatStore.swift; sourceTree = "<group>"; };
+		CA1000032F30000000000001 /* ChatListDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatListDataSource.swift; sourceTree = "<group>"; };
+		CA1000042F30000000000001 /* ChatMessageCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessageCell.swift; sourceTree = "<group>"; };
+		CA1000052F30000000000001 /* ChatComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatComposerView.swift; sourceTree = "<group>"; };
+		CA1000062F30000000000001 /* KeyboardSyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardSyncCoordinator.swift; sourceTree = "<group>"; };
+		CA1000072F30000000000001 /* OpenAITextChatService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAITextChatService.swift; sourceTree = "<group>"; };
+		CA1000082F30000000000001 /* TypedChatController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypedChatController.swift; sourceTree = "<group>"; };
+		CA1000092F30000000000001 /* ClaraChatHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaraChatHeaderView.swift; sourceTree = "<group>"; };
+		CA10000A2F30000000000001 /* ChatSessionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatSessionsViewController.swift; sourceTree = "<group>"; };
+		CA10000B2F30000000000001 /* ClaraChatViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaraChatViewController.swift; sourceTree = "<group>"; };
+		CA10000C2F30000000000001 /* APIConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIConfig.swift; sourceTree = "<group>"; };
+		CA10000D2F30000000000001 /* APIConfig.example.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = APIConfig.example.plist; sourceTree = "<group>"; };
+		CC1111AA2EAE000000000001 /* HomeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HomeViewController.h; sourceTree = "<group>"; };
+		CC1111AA2EAE000000000002 /* HomeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = HomeViewController.m; sourceTree = "<group>"; };
+		CC2222AA2EAE000000000001 /* AppTheme.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppTheme.h; sourceTree = "<group>"; };
+		CC2222AA2EAE000000000002 /* AppTheme.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppTheme.m; sourceTree = "<group>"; };
+		CE0977BA63166C9D294CBE9E /* CourseDetailViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CourseDetailViewController.swift; sourceTree = "<group>"; };
+		DA1000012F40000000000001 /* SeeitRedTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeeitRedTheme.swift; sourceTree = "<group>"; };
+		DA1000022F40000000000001 /* ClaraOrbView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaraOrbView.swift; sourceTree = "<group>"; };
+		DA1000032F40000000000001 /* RainbowWaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RainbowWaveformView.swift; sourceTree = "<group>"; };
+		DA1000042F40000000000001 /* RewardManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardManager.swift; sourceTree = "<group>"; };
+		DA1000052F40000000000001 /* VoiceSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceSessionManager.swift; sourceTree = "<group>"; };
+		DA1000062F40000000000001 /* VoiceHomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceHomeViewController.swift; sourceTree = "<group>"; };
+		DA1000072F40000000000001 /* OnboardingPageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPageViewController.swift; sourceTree = "<group>"; };
+		DA1000082F40000000000001 /* WelcomePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomePage.swift; sourceTree = "<group>"; };
+		DA1000092F40000000000001 /* MeetClaraPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetClaraPage.swift; sourceTree = "<group>"; };
+		DA10000A2F40000000000001 /* GlassesFeaturesPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassesFeaturesPage.swift; sourceTree = "<group>"; };
+		DA10000B2F40000000000001 /* ControlsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsPage.swift; sourceTree = "<group>"; };
+		DA10000C2F40000000000001 /* ParentSetupPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentSetupPage.swift; sourceTree = "<group>"; };
+		DA10000D2F40000000000001 /* SeeitChatHistoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeeitChatHistoryViewController.swift; sourceTree = "<group>"; };
+		DA10000E2F40000000000001 /* SeeitChatDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeeitChatDetailViewController.swift; sourceTree = "<group>"; };
+		DA10000F2F40000000000001 /* SeeitSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeeitSettingsViewController.swift; sourceTree = "<group>"; };
+		DA1000102F40000000000001 /* ParentalControlsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentalControlsViewController.swift; sourceTree = "<group>"; };
+		DA2000012F50000000000001 /* HexTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HexTabBar.swift; sourceTree = "<group>"; };
+		DA2000022F50000000000001 /* TasksMatrixViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksMatrixViewController.swift; sourceTree = "<group>"; };
+		DD1111002EBF000000000001 /* ChatMessage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ChatMessage.h; sourceTree = "<group>"; };
+		DD1111002EBF000000000002 /* ChatMessage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ChatMessage.m; sourceTree = "<group>"; };
+		DD2222002EBF000000000001 /* OpenAIRealtimeManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenAIRealtimeManager.h; sourceTree = "<group>"; };
+		DD2222002EBF000000000002 /* OpenAIRealtimeManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OpenAIRealtimeManager.m; sourceTree = "<group>"; };
+		DD3333002EBF000000000001 /* AudioCaptureManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AudioCaptureManager.h; sourceTree = "<group>"; };
+		DD3333002EBF000000000002 /* AudioCaptureManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AudioCaptureManager.m; sourceTree = "<group>"; };
+		DD4444002EBF000000000001 /* AudioPlaybackManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AudioPlaybackManager.h; sourceTree = "<group>"; };
+		DD4444002EBF000000000002 /* AudioPlaybackManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AudioPlaybackManager.m; sourceTree = "<group>"; };
+		E70C8B84C69741349E29B27D /* OnboardingViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OnboardingViewController.h; sourceTree = "<group>"; };
+		E9666AB7838127042DBDF815 /* GlassesStatusViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GlassesStatusViewController.swift; sourceTree = "<group>"; };
+		EE5555002EBF000000000001 /* LiveKitVoiceSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveKitVoiceSession.swift; sourceTree = "<group>"; };
+		FE4FF3DE2B55A0E595F1D9D1 /* LiveChatPanelViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LiveChatPanelViewController.swift; sourceTree = "<group>"; };
+		FF1111002EC0000000000001 /* ShiroViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShiroViewController.h; sourceTree = "<group>"; };
+		FF1111002EC0000000000002 /* ShiroViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ShiroViewController.m; sourceTree = "<group>"; };
+		FF2222002EC0000000000001 /* SettingsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SettingsViewController.h; sourceTree = "<group>"; };
+		FF2222002EC0000000000002 /* SettingsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SettingsViewController.m; sourceTree = "<group>"; };
+		FF3333002EC0000000000001 /* WaveformView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WaveformView.h; sourceTree = "<group>"; };
+		FF3333002EC0000000000002 /* WaveformView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WaveformView.m; sourceTree = "<group>"; };
+		GG1111002EBF000000000001 /* VoiceProviderConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceProviderConfig.swift; sourceTree = "<group>"; };
+		HH1111002EC1000000000001 /* RemindersViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RemindersViewController.h; sourceTree = "<group>"; };
+		HH1111002EC1000000000002 /* RemindersViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RemindersViewController.m; sourceTree = "<group>"; };
+		HH2222002EC1000000000001 /* MedicationScheduleViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MedicationScheduleViewController.h; sourceTree = "<group>"; };
+		HH2222002EC1000000000002 /* MedicationScheduleViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MedicationScheduleViewController.m; sourceTree = "<group>"; };
+		HH3333002EC1000000000001 /* MedicationLogsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MedicationLogsViewController.h; sourceTree = "<group>"; };
+		HH3333002EC1000000000002 /* MedicationLogsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MedicationLogsViewController.m; sourceTree = "<group>"; };
+		II1111002EC1000000000001 /* AccountViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AccountViewController.h; sourceTree = "<group>"; };
+		II1111002EC1000000000002 /* AccountViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AccountViewController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		760D699E2E9EECF400FFE27F /* Exceptions for "scan" folder in "SeeitRed" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				QCScanViewController.h,
+			);
+			target = AA1313562E2F903500B03938 /* SeeitRed */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		760D699D2E9EECED00FFE27F /* scan */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				760D699E2E9EECF400FFE27F /* Exceptions for "scan" folder in "SeeitRed" target */,
+			);
+			path = scan;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA1313542E2F903500B03938 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA13172A2E31290900B03938 /* ../../sdks/glasses/ios/Vendor/QCSDK.framework in Frameworks */,
+				7DA5BF3B2F236F5600EF0DAB /* VeepooBleSDK.framework in Frameworks */,
+				7DA5BF3D2F236F5700EF0DAB /* JL_BLEKit.framework in Frameworks */,
+				7DA5BF402F236F5800EF0DAB /* ZipZap.framework in Frameworks */,
+				7DA5BF432F236F5900EF0DAB /* ABParTool.framework in Frameworks */,
+				7DA5BF462F236F5A00EF0DAB /* DFUnits.framework in Frameworks */,
+				7DA5BF492F236F5B00EF0DAB /* GRDFUSDK.framework in Frameworks */,
+				7DA5BF4C2F236F5C00EF0DAB /* JLDialUnit.framework in Frameworks */,
+				AA7777042E99ACCC00B03938 /* CoreLocation.framework in Frameworks */,
+				4CEB18615C396976D018039B /* Pods_SeeitRed.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0C253CA5BAB34F0CAA817B0E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				365762FED1B8435D845770C1 /* LiquidGlassTabBar.h */,
+				0E31DE684A9B42129495B3DB /* LiquidGlassTabBar.m */,
+				DA1000022F40000000000001 /* ClaraOrbView.swift */,
+				DA1000032F40000000000001 /* RainbowWaveformView.swift */,
+				DA1000042F40000000000001 /* RewardManager.swift */,
+				DA2000012F50000000000001 /* HexTabBar.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		7DA5BF7E2F2370F000EF0DAB /* Wearables */ = {
+			isa = PBXGroup;
+			children = (
+				7DA5BF6A2F2370F000EF0DAB /* BandViewController.h */,
+				7DA5BF6B2F2370F000EF0DAB /* BandViewController.m */,
+				7DA5BF6C2F2370F000EF0DAB /* BloodAnalysisViewController.h */,
+				7DA5BF6D2F2370F000EF0DAB /* BloodAnalysisViewController.m */,
+				7DA5BF6E2F2370F000EF0DAB /* BodyCompositionViewController.h */,
+				7DA5BF6F2F2370F000EF0DAB /* BodyCompositionViewController.m */,
+				7DA5BF702F2370F000EF0DAB /* ECGViewController.h */,
+				7DA5BF712F2370F000EF0DAB /* ECGViewController.m */,
+				7DA5BF722F2370F000EF0DAB /* HealthMetricCardView.h */,
+				7DA5BF732F2370F000EF0DAB /* HealthMetricCardView.m */,
+				7DA5BF742F2370F000EF0DAB /* RawSensorViewController.h */,
+				7DA5BF752F2370F000EF0DAB /* RawSensorViewController.m */,
+				7DA5BF762F2370F000EF0DAB /* RingViewController.h */,
+				7DA5BF772F2370F000EF0DAB /* RingViewController.m */,
+				7DA5BF782F2370F000EF0DAB /* SleepDetailViewController.h */,
+				7DA5BF792F2370F000EF0DAB /* SleepDetailViewController.m */,
+				7DA5BF7A2F2370F000EF0DAB /* WearableDeviceManager.h */,
+				7DA5BF7B2F2370F000EF0DAB /* WearableDeviceManager.m */,
+				7DA5BF7C2F2370F000EF0DAB /* WearableScanViewController.h */,
+				7DA5BF7D2F2370F000EF0DAB /* WearableScanViewController.m */,
+			);
+			path = Wearables;
+			sourceTree = "<group>";
+		};
+		AA13134E2E2F903500B03938 = {
+			isa = PBXGroup;
+			children = (
+				AA1313842E2F904500B03938 /* SeeitRed */,
+				AA13138D2E2F915600B03938 /* Frameworks */,
+				AA1313582E2F903500B03938 /* Products */,
+				C8A62F8C6E0709683F1C6CF4 /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		AA1313582E2F903500B03938 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA1313572E2F903500B03938 /* SeeitRed.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA1313842E2F904500B03938 /* SeeitRed */ = {
+			isa = PBXGroup;
+			children = (
+				7DA5BF7E2F2370F000EF0DAB /* Wearables */,
+				FF4444002EC0000000000001 /* SeeitRed */,
+				0C253CA5BAB34F0CAA817B0E /* Components */,
+				CC3333AA2EAE000000000001 /* Theme */,
+				D7B66DA893C743199802EBF2 /* Onboarding */,
+				DD5555002EBF000000000001 /* Voice */,
+				DA3000012F40000000000001 /* VoiceHome */,
+				CA3000012F30000000000001 /* Chat */,
+				CA3000022F30000000000001 /* Config */,
+				DA3000022F40000000000001 /* Settings */,
+				760D699D2E9EECED00FFE27F /* scan */,
+				76BE5E782E847A3E008B17F4 /* SeeitRed.entitlements */,
+				AA1317282E3128F300B03938 /* ../../sdks/glasses/ios/Vendor/QCSDK.framework */,
+				AA1313772E2F904500B03938 /* AppDelegate.h */,
+				AA1313782E2F904500B03938 /* AppDelegate.m */,
+				AA7777012E99ABCD00B03938 /* SceneDelegate.h */,
+				AA7777022E99ABCD00B03938 /* SceneDelegate.m */,
+				CC1111AA2EAE000000000001 /* HomeViewController.h */,
+				CC1111AA2EAE000000000002 /* HomeViewController.m */,
+				HH1111002EC1000000000001 /* RemindersViewController.h */,
+				HH1111002EC1000000000002 /* RemindersViewController.m */,
+				HH2222002EC1000000000001 /* MedicationScheduleViewController.h */,
+				HH2222002EC1000000000002 /* MedicationScheduleViewController.m */,
+				HH3333002EC1000000000001 /* MedicationLogsViewController.h */,
+				HH3333002EC1000000000002 /* MedicationLogsViewController.m */,
+				II1111002EC1000000000001 /* AccountViewController.h */,
+				II1111002EC1000000000002 /* AccountViewController.m */,
+				AA1313822E2F904500B03938 /* ViewController.h */,
+				AA1313832E2F904500B03938 /* ViewController.m */,
+				AA9999A02E40000000B03938 /* GlassesMediaDownloader.h */,
+				AA9999A12E40000000B03938 /* GlassesMediaDownloader.m */,
+				AA3B780F02F5BF4117A50E15E /* GlassesWiFiHandler.h */,
+				AA3F9EECA526B44F57816A70E /* GlassesWiFiHandler.m */,
+				BBEA4D0FAD /* MediaGalleryViewController.h */,
+				760D69942E9EE76400FFE27F /* GlassesFrameworkTypes.h */,
+				BB48D45A88 /* MediaGalleryViewController.m */,
+				760D69962E9EE77000FFE27F /* WiFiTransferManager.m */,
+				760D699F2E9EED2400FFE27F /* QCScanView.h */,
+				760D69A12E9EED3300FFE27F /* QCScanView.m */,
+				760D69922E9EE75A00FFE27F /* WiFiTransferManager.h */,
+				760D699A2E9EEC2F00FFE27F /* DeviceStatusCheck.h */,
+				760D69982E9EEC0F00FFE27F /* DeviceStatusCheck.m */,
+				AA1313BA2E2F9E9800B03938 /* QCCentralManager.h */,
+				AA1313BB2E2F9E9800B03938 /* QCCentralManager.m */,
+				AA1313792E2F904500B03938 /* Assets.xcassets */,
+				AA13137A2E2F904500B03938 /* Info.plist */,
+				AA13137C2E2F904500B03938 /* LaunchScreen.storyboard */,
+				AA13137D2E2F904500B03938 /* main.m */,
+				6A19D68C6BEDFCFDFD3F27A6 /* RemindersViewController.swift */,
+			);
+			path = SeeitRed;
+			sourceTree = "<group>";
+		};
+		AA13138D2E2F915600B03938 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7DA5BF3A2F236F5500EF0DAB /* VeepooBleSDK.framework */,
+				7DA5BF3E2F236F5700EF0DAB /* JL_BLEKit.framework */,
+				7DA5BF412F236F5800EF0DAB /* ZipZap.framework */,
+				7DA5BF442F236F5900EF0DAB /* ABParTool.framework */,
+				7DA5BF472F236F5A00EF0DAB /* DFUnits.framework */,
+				7DA5BF4A2F236F5B00EF0DAB /* GRDFUSDK.framework */,
+				7DA5BF4D2F236F5C00EF0DAB /* JLDialUnit.framework */,
+				AA13138E2E2F915600B03938 /* QCSDK.framework */,
+				AA7777052E99ACCC00B03938 /* CoreLocation.framework */,
+				B5D6E3FE16D06F1FB255B851 /* Pods_SeeitRed.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C8A62F8C6E0709683F1C6CF4 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				15D97BE2511BC7FA579CC006 /* Pods-SeeitRed.debug.xcconfig */,
+				7DA4799610101335CD5F57D3 /* Pods-SeeitRed.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		CA3000012F30000000000001 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				CA1000012F30000000000001 /* ChatModels.swift */,
+				CA1000022F30000000000001 /* ChatStore.swift */,
+				CA1000032F30000000000001 /* ChatListDataSource.swift */,
+				CA1000042F30000000000001 /* ChatMessageCell.swift */,
+				CA1000052F30000000000001 /* ChatComposerView.swift */,
+				CA1000062F30000000000001 /* KeyboardSyncCoordinator.swift */,
+				CA1000072F30000000000001 /* OpenAITextChatService.swift */,
+				CA1000082F30000000000001 /* TypedChatController.swift */,
+				CA1000092F30000000000001 /* ClaraChatHeaderView.swift */,
+				CA10000A2F30000000000001 /* ChatSessionsViewController.swift */,
+				CA10000B2F30000000000001 /* ClaraChatViewController.swift */,
+				DA10000D2F40000000000001 /* SeeitChatHistoryViewController.swift */,
+				DA10000E2F40000000000001 /* SeeitChatDetailViewController.swift */,
+				08C4EBC7F5E7F8C74436ABB7 /* ChatMediaStore.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		CA3000022F30000000000001 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				CA10000C2F30000000000001 /* APIConfig.swift */,
+				CA10000D2F30000000000001 /* APIConfig.example.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		CC3333AA2EAE000000000001 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				7DA5BFBF2F2766B300EF0DAB /* LiquidGlassView.h */,
+				7DA5BFC02F2766B300EF0DAB /* LiquidGlassView.m */,
+				CC2222AA2EAE000000000001 /* AppTheme.h */,
+				CC2222AA2EAE000000000002 /* AppTheme.m */,
+				DA1000012F40000000000001 /* SeeitRedTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		D7B66DA893C743199802EBF2 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				E70C8B84C69741349E29B27D /* OnboardingViewController.h */,
+				8049065A82DE4DCA9A8A7F26 /* OnboardingViewController.m */,
+				DA1000072F40000000000001 /* OnboardingPageViewController.swift */,
+				DA1000082F40000000000001 /* WelcomePage.swift */,
+				DA1000092F40000000000001 /* MeetClaraPage.swift */,
+				DA10000A2F40000000000001 /* GlassesFeaturesPage.swift */,
+				DA10000B2F40000000000001 /* ControlsPage.swift */,
+				DA10000C2F40000000000001 /* ParentSetupPage.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		DA3000012F40000000000001 /* VoiceHome */ = {
+			isa = PBXGroup;
+			children = (
+				DA1000062F40000000000001 /* VoiceHomeViewController.swift */,
+				051AEE8A8948516BC50B4407 /* AgentSelectorViewController.swift */,
+				3B64F36A4F019788A257EDA7 /* UpgradePopupViewController.swift */,
+				FE4FF3DE2B55A0E595F1D9D1 /* LiveChatPanelViewController.swift */,
+				1D3888D369F85D14B7D8F86E /* SeeitPagingContainerViewController.swift */,
+				DA2000022F50000000000001 /* TasksMatrixViewController.swift */,
+			);
+			path = VoiceHome;
+			sourceTree = "<group>";
+		};
+		DA3000022F40000000000001 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				DA10000F2F40000000000001 /* SeeitSettingsViewController.swift */,
+				DA1000102F40000000000001 /* ParentalControlsViewController.swift */,
+				831606FAE2012294190A6C47 /* ProfileEditorViewController.swift */,
+				1F6D537036BE191E286F3ED5 /* RewardsViewController.swift */,
+				E9666AB7838127042DBDF815 /* GlassesStatusViewController.swift */,
+				CE0977BA63166C9D294CBE9E /* CourseDetailViewController.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		DD5555002EBF000000000001 /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				DD1111002EBF000000000001 /* ChatMessage.h */,
+				DD1111002EBF000000000002 /* ChatMessage.m */,
+				DD2222002EBF000000000001 /* OpenAIRealtimeManager.h */,
+				DD2222002EBF000000000002 /* OpenAIRealtimeManager.m */,
+				DD3333002EBF000000000001 /* AudioCaptureManager.h */,
+				DD3333002EBF000000000002 /* AudioCaptureManager.m */,
+				DD4444002EBF000000000001 /* AudioPlaybackManager.h */,
+				DD4444002EBF000000000002 /* AudioPlaybackManager.m */,
+				EE5555002EBF000000000001 /* LiveKitVoiceSession.swift */,
+				GG1111002EBF000000000001 /* VoiceProviderConfig.swift */,
+				DA1000052F40000000000001 /* VoiceSessionManager.swift */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+		FF4444002EC0000000000001 /* SeeitRed */ = {
+			isa = PBXGroup;
+			children = (
+				FF1111002EC0000000000001 /* ShiroViewController.h */,
+				FF1111002EC0000000000002 /* ShiroViewController.m */,
+				FF2222002EC0000000000001 /* SettingsViewController.h */,
+				FF2222002EC0000000000002 /* SettingsViewController.m */,
+				FF3333002EC0000000000001 /* WaveformView.h */,
+				FF3333002EC0000000000002 /* WaveformView.m */,
+			);
+			path = SeeitRed;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		02085E653BA95504E9633D0E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				760D69932E9EE75A00FFE27F /* WiFiTransferManager.h in Headers */,
+				760D699B2E9EEC2F00FFE27F /* DeviceStatusCheck.h in Headers */,
+				760D69A02E9EED2400FFE27F /* QCScanView.h in Headers */,
+				760D69952E9EE76400FFE27F /* GlassesFrameworkTypes.h in Headers */,
+				7DA5BF7F2F2370F000EF0DAB /* SleepDetailViewController.h in Headers */,
+				7DA5BF802F2370F000EF0DAB /* BloodAnalysisViewController.h in Headers */,
+				7DA5BF812F2370F000EF0DAB /* BodyCompositionViewController.h in Headers */,
+				7DA5BF822F2370F000EF0DAB /* RingViewController.h in Headers */,
+				7DA5BF832F2370F000EF0DAB /* RawSensorViewController.h in Headers */,
+				7DA5BF842F2370F000EF0DAB /* WearableDeviceManager.h in Headers */,
+				7DA5BF852F2370F000EF0DAB /* BandViewController.h in Headers */,
+				7DA5BF862F2370F000EF0DAB /* HealthMetricCardView.h in Headers */,
+				7DA5BF872F2370F000EF0DAB /* WearableScanViewController.h in Headers */,
+				7DA5BF882F2370F000EF0DAB /* ECGViewController.h in Headers */,
+				AA3B780F42F5BF4117A50E15E /* GlassesWiFiHandler.h in Headers */,
+				CC1111AC2EAE000000000001 /* HomeViewController.h in Headers */,
+				CC2222AC2EAE000000000001 /* AppTheme.h in Headers */,
+				DD1111022EBF000000000001 /* ChatMessage.h in Headers */,
+				7DA5BFC12F2766B300EF0DAB /* LiquidGlassView.h in Headers */,
+				DD2222022EBF000000000001 /* OpenAIRealtimeManager.h in Headers */,
+				DD3333022EBF000000000001 /* AudioCaptureManager.h in Headers */,
+				DD4444022EBF000000000001 /* AudioPlaybackManager.h in Headers */,
+				FF1111022EC0000000000001 /* ShiroViewController.h in Headers */,
+				FF2222022EC0000000000001 /* SettingsViewController.h in Headers */,
+				FF3333022EC0000000000001 /* WaveformView.h in Headers */,
+				HH2222022EC1000000000001 /* MedicationScheduleViewController.h in Headers */,
+				HH3333022EC1000000000001 /* MedicationLogsViewController.h in Headers */,
+				II1111022EC1000000000001 /* AccountViewController.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		AA1313562E2F903500B03938 /* SeeitRed */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA13136F2E2F903600B03938 /* Build configuration list for PBXNativeTarget "SeeitRed" */;
+			buildPhases = (
+				C3BB62771D67527C35413A9F /* [CP] Check Pods Manifest.lock */,
+				AA1313532E2F903500B03938 /* Sources */,
+				AA1313542E2F903500B03938 /* Frameworks */,
+				AA1313552E2F903500B03938 /* Resources */,
+				AA13172C2E31290A00B03938 /* Embed Frameworks */,
+				02085E653BA95504E9633D0E /* Headers */,
+				19F467DEA5BA377209690CE4 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				760D699D2E9EECED00FFE27F /* scan */,
+			);
+			name = SeeitRed;
+			productName = SeeitRed;
+			productReference = AA1313572E2F903500B03938 /* SeeitRed.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA13134F2E2F903500B03938 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					AA1313562E2F903500B03938 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = AA1313522E2F903500B03938 /* Build configuration list for PBXProject "SeeitRed" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA13134E2E2F903500B03938;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AA1313582E2F903500B03938 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA1313562E2F903500B03938 /* SeeitRed */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA1313552E2F903500B03938 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1313892E2F904500B03938 /* Assets.xcassets in Resources */,
+				AA13138B2E2F904500B03938 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		19F467DEA5BA377209690CE4 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SeeitRed/Pods-SeeitRed-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SeeitRed/Pods-SeeitRed-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SeeitRed/Pods-SeeitRed-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C3BB62771D67527C35413A9F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SeeitRed-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA1313532E2F903500B03938 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1313852E2F904500B03938 /* AppDelegate.m in Sources */,
+				760D69992E9EEC0F00FFE27F /* DeviceStatusCheck.m in Sources */,
+				AA1313BC2E2F9E9800B03938 /* QCCentralManager.m in Sources */,
+				AA1313862E2F904500B03938 /* main.m in Sources */,
+				760D69972E9EE77000FFE27F /* WiFiTransferManager.m in Sources */,
+				760D69A22E9EED3300FFE27F /* QCScanView.m in Sources */,
+				AA1313882E2F904500B03938 /* ViewController.m in Sources */,
+				AA9999A22E40000000B03938 /* GlassesMediaDownloader.m in Sources */,
+				AA3B780F12F5BF4117A50E15E /* GlassesWiFiHandler.m in Sources */,
+				BB9E74E1FE /* MediaGalleryViewController.m in Sources */,
+				AA7777032E99ABCD00B03938 /* SceneDelegate.m in Sources */,
+				CC1111AB2EAE000000000001 /* HomeViewController.m in Sources */,
+				CC2222AB2EAE000000000001 /* AppTheme.m in Sources */,
+				DD1111012EBF000000000001 /* ChatMessage.m in Sources */,
+				DD2222012EBF000000000001 /* OpenAIRealtimeManager.m in Sources */,
+				DD3333012EBF000000000001 /* AudioCaptureManager.m in Sources */,
+				DD4444012EBF000000000001 /* AudioPlaybackManager.m in Sources */,
+				EE5555012EBF000000000001 /* LiveKitVoiceSession.swift in Sources */,
+				GG1111012EBF000000000001 /* VoiceProviderConfig.swift in Sources */,
+				CA2000012F30000000000001 /* ChatModels.swift in Sources */,
+				CA2000022F30000000000001 /* ChatStore.swift in Sources */,
+				CA2000032F30000000000001 /* ChatListDataSource.swift in Sources */,
+				CA2000042F30000000000001 /* ChatMessageCell.swift in Sources */,
+				CA2000052F30000000000001 /* ChatComposerView.swift in Sources */,
+				CA2000062F30000000000001 /* KeyboardSyncCoordinator.swift in Sources */,
+				CA2000072F30000000000001 /* OpenAITextChatService.swift in Sources */,
+				CA2000082F30000000000001 /* TypedChatController.swift in Sources */,
+				CA2000092F30000000000001 /* ClaraChatHeaderView.swift in Sources */,
+				CA20000A2F30000000000001 /* ChatSessionsViewController.swift in Sources */,
+				CA20000B2F30000000000001 /* ClaraChatViewController.swift in Sources */,
+				CA20000C2F30000000000001 /* APIConfig.swift in Sources */,
+				FF1111012EC0000000000001 /* ShiroViewController.m in Sources */,
+				7DA5BF892F2370F000EF0DAB /* RawSensorViewController.m in Sources */,
+				7DA5BF8A2F2370F000EF0DAB /* SleepDetailViewController.m in Sources */,
+				7DA5BF8B2F2370F000EF0DAB /* ECGViewController.m in Sources */,
+				7DA5BF8C2F2370F000EF0DAB /* BandViewController.m in Sources */,
+				7DA5BF8D2F2370F000EF0DAB /* WearableScanViewController.m in Sources */,
+				7DA5BF8E2F2370F000EF0DAB /* HealthMetricCardView.m in Sources */,
+				7DA5BF8F2F2370F000EF0DAB /* WearableDeviceManager.m in Sources */,
+				7DA5BF902F2370F000EF0DAB /* BodyCompositionViewController.m in Sources */,
+				7DA5BF912F2370F000EF0DAB /* BloodAnalysisViewController.m in Sources */,
+				7DA5BF922F2370F000EF0DAB /* RingViewController.m in Sources */,
+				FF2222012EC0000000000001 /* SettingsViewController.m in Sources */,
+				FF3333012EC0000000000001 /* WaveformView.m in Sources */,
+				HH2222012EC1000000000001 /* MedicationScheduleViewController.m in Sources */,
+				HH3333012EC1000000000001 /* MedicationLogsViewController.m in Sources */,
+				II1111012EC1000000000001 /* AccountViewController.m in Sources */,
+				7DA5BFC22F2766B300EF0DAB /* LiquidGlassView.m in Sources */,
+				DB1000012F40000000000001 /* SeeitRedTheme.swift in Sources */,
+				DB1000022F40000000000001 /* ClaraOrbView.swift in Sources */,
+				DB1000032F40000000000001 /* RainbowWaveformView.swift in Sources */,
+				DB1000042F40000000000001 /* RewardManager.swift in Sources */,
+				DB2000012F50000000000001 /* HexTabBar.swift in Sources */,
+				DB2000022F50000000000001 /* TasksMatrixViewController.swift in Sources */,
+				DB1000052F40000000000001 /* VoiceSessionManager.swift in Sources */,
+				DB1000062F40000000000001 /* VoiceHomeViewController.swift in Sources */,
+				DB1000072F40000000000001 /* OnboardingPageViewController.swift in Sources */,
+				DB1000082F40000000000001 /* WelcomePage.swift in Sources */,
+				DB1000092F40000000000001 /* MeetClaraPage.swift in Sources */,
+				DB10000A2F40000000000001 /* GlassesFeaturesPage.swift in Sources */,
+				DB10000B2F40000000000001 /* ControlsPage.swift in Sources */,
+				DB10000C2F40000000000001 /* ParentSetupPage.swift in Sources */,
+				DB10000D2F40000000000001 /* SeeitChatHistoryViewController.swift in Sources */,
+				DB10000E2F40000000000001 /* SeeitChatDetailViewController.swift in Sources */,
+				DB10000F2F40000000000001 /* SeeitSettingsViewController.swift in Sources */,
+				DB1000102F40000000000001 /* ParentalControlsViewController.swift in Sources */,
+				0554FD4DCF7A63EBFF27963D /* ProfileEditorViewController.swift in Sources */,
+				D09D06D20CE0DD3EBBA99094 /* RewardsViewController.swift in Sources */,
+				76D37946EF435B9892B48680 /* GlassesStatusViewController.swift in Sources */,
+				37EA4AF868D73D4CC0FDD20B /* AgentSelectorViewController.swift in Sources */,
+				FACBF48366B8508E3428834B /* UpgradePopupViewController.swift in Sources */,
+				B68BAD9DCB64F526A93E04CB /* CourseDetailViewController.swift in Sources */,
+				1C22696469E15570C0812D32 /* LiveChatPanelViewController.swift in Sources */,
+				166A9E03C84F51393842042A /* RemindersViewController.swift in Sources */,
+				BC0A7B15303C75AF2E8D80E5 /* SeeitPagingContainerViewController.swift in Sources */,
+				24F2DACF60E2E2D5D20A0769 /* ChatMediaStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		AA13137C2E2F904500B03938 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA13137B2E2F904500B03938 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		AA1313702E2F903600B03938 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 15D97BE2511BC7FA579CC006 /* Pods-SeeitRed.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SeeitRed/SeeitRed.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 632TGC43B3;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(PROJECT_DIR)/Frameworks",
+					"$(PROJECT_DIR)/../../sdks/glasses/ios/Vendor",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SeeitRed/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "App needs to use your bluetooth device";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "App needs to use your bluetooth device";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Location access lets the app verify Wi-Fi connection status for your glasses.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.seeitred.glass;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "SeeitRed/SeeitRed-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA1313712E2F903600B03938 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7DA4799610101335CD5F57D3 /* Pods-SeeitRed.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SeeitRed/SeeitRed.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 632TGC43B3;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(PROJECT_DIR)/Frameworks",
+					"$(PROJECT_DIR)/../../sdks/glasses/ios/Vendor",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SeeitRed/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "App needs to use your bluetooth device";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "App needs to use your bluetooth device";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Location access lets the app verify Wi-Fi connection status for your glasses.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.seeitred.glass;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "SeeitRed/SeeitRed-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AA1313722E2F903600B03938 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		AA1313732E2F903600B03938 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA1313522E2F903500B03938 /* Build configuration list for PBXProject "SeeitRed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA1313722E2F903600B03938 /* Debug */,
+				AA1313732E2F903600B03938 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA13136F2E2F903600B03938 /* Build configuration list for PBXNativeTarget "SeeitRed" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA1313702E2F903600B03938 /* Debug */,
+				AA1313712E2F903600B03938 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA13134F2E2F903500B03938 /* Project object */;
+}

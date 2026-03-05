@@ -1,0 +1,19 @@
+{
+  "name": "Nikhil",
+  "contacts": {
+    "nikhil": {"phone": "+1234567890", "relationship": "self"},
+    "son": {"phone": "+1234567890", "relationship": "son"},
+    "mom": {"phone": "+0987654321", "relationship": "mother"},
+    "mother": {"phone": "+0987654321", "relationship": "mother"},
+    "dad": {"phone": "+1122334455", "relationship": "father"},
+    "father": {"phone": "+1122334455", "relationship": "father"},
+    "wife": {"phone": "+1555666777", "relationship": "wife"},
+    "doctor": {"phone": "+1888999000", "relationship": "doctor"},
+    "dr": {"phone": "+1888999000", "relationship": "doctor"},
+    "brother": {"phone": "+1777888999", "relationship": "brother"}
+  },
+  "preferences": {
+    "wake_time": "07:00",
+    "sleep_time": "22:00"
+  }
+}

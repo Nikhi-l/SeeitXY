@@ -1,0 +1,6 @@
+framework module XingYiGlassesSDK {
+  umbrella header "XingYiGlassesSDK.h"
+  export *
+
+  module * { export * }
+}

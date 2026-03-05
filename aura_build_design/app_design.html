@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SeeIt Glass — Founders Edition</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://code.iconify.design/iconify-icon/2.2.1/iconify-icon.min.js"></script>
+  <style>
+    /* HexOS Geometric Primitives */
+    .clip-hex { clip-path: polygon(50% 0%, 93.3% 25%, 93.3% 75%, 50% 100%, 6.7% 75%, 6.7% 25%); }
+    .clip-chamfer { clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px); }
+    .clip-chamfer-sm { clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px); }
+    .clip-chamfer-lg { clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px); }
+
+    /* HexOS Animations */
+    @keyframes spin-hex { 100% { transform: rotate(360deg); } }
+    @keyframes dash-draw { to { stroke-dashoffset: 0; } }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translate(-50%, 6px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    .animate-spin-slow { animation: spin-hex 3s linear infinite; }
+    .animate-dash { animation: dash-draw 2s linear infinite; }
+    .animate-fade-in { animation: fadeIn 180ms ease-out forwards; }
+
+    button { -webkit-tap-highlight-color: transparent; }
+    
+    /* Scrollbar hiding for clean UI */
+    ::-webkit-scrollbar { display: none; }
+    * { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen bg-[#050505] text-[#E5E5E5] antialiased flex items-center justify-center p-6 selection:bg-[#E60000] selection:text-[#FFFFFF]" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;">
+  <div class="w-full max-w-4xl">
+    <div class="flex flex-col items-center gap-6">
+      <!-- Device frame -->
+      <div class="relative ring-1 ring-white/10 rounded-[2.5rem] p-3 bg-black shadow-2xl">
+        <!-- Side buttons -->
+        <div class="pointer-events-none absolute -left-1 top-28 h-16 w-[0.2rem] rounded-r-full bg-white/10"></div>
+        <div class="pointer-events-none absolute -right-1 top-24 h-10 w-[0.2rem] rounded-l-full bg-white/10"></div>
+        <div class="pointer-events-none absolute -right-1 top-40 h-20 w-[0.2rem] rounded-l-full bg-white/10"></div>
+
+        <!-- Screen -->
+        <div id="screen" class="relative overflow-hidden w-[24.5625rem] max-w-[24.5625rem] h-[53.25rem] bg-[#050505] border border-white/5 rounded-[1.875rem]">
+          <!-- Dynamic Island -->
+          <div class="pointer-events-none absolute left-1/2 top-2 z-40 h-7 w-40 -translate-x-1/2 rounded-full bg-black/90 ring-1 ring-white/5"></div>
+
+          <!-- Status bar -->
+          <div class="flex items-center justify-between pt-5 px-5 text-xs text-white/70">
+            <div class="font-normal tracking-tight">9:41</div>
+            <div class="flex items-center gap-2">
+              <iconify-icon icon="solar:signal-linear" class="text-sm" style="color: rgba(255,255,255,0.7);" stroke-width="1.5"></iconify-icon>
+              <iconify-icon icon="solar:wifi-router-linear" class="text-sm" style="color: rgba(255,255,255,0.7);" stroke-width="1.5"></iconify-icon>
+              <div class="flex items-center gap-1">
+                <span class="font-normal" style="font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;">85%</span>
+                <iconify-icon icon="solar:battery-full-linear" class="text-sm" style="color: rgba(255,255,255,0.7);" stroke-width="1.5"></iconify-icon>
+              </div>
+            </div>
+          </div>
+
+          <!-- Views -->
+          <main class="relative h-full">
+            <!-- ONBOARDING (5) -->
+            <section id="view-onboarding" class="absolute inset-0 flex flex-col z-20 bg-[#050505]">
+              <div class="flex-1 px-5">
+                <!-- Screen content wrapper -->
+                <div class="h-full flex flex-col">
+                  <!-- Screen 1 -->
+                  <div data-onboard="1" class="flex-1 flex flex-col items-center justify-center text-center">
+                    <div class="mb-8">
+                      <div class="clip-hex mx-auto h-24 w-24 flex items-center justify-center bg-[#1B2124] border border-[#E60000] shadow-[0_0_30px_rgba(230,0,0,0.2)] transition-transform duration-500 hover:scale-105">
+                        <iconify-icon icon="solar:glasses-linear" class="text-5xl text-white" stroke-width="1.5"></iconify-icon>
+                      </div>
+                    </div>
+
+                    <div class="flex flex-col gap-2 items-center">
+                      <h1 class="text-3xl font-normal tracking-tight text-white" style="font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 0.125rem;">
+                        SEEIT GLASS
+                      </h1>
+                      <p class="text-sm text-[#E60000] font-mono uppercase tracking-widest mt-1 font-normal">
+                        Founders Edition
+                      </p>
+                      <p class="text-xs text-gray-500 font-mono uppercase tracking-widest mt-2">
+                        System_Initialization
+                      </p>
+                    </div>
+                    <div class="mt-6 text-sm text-gray-400 font-normal">
+                      Your AI in the periphery.
+                    </div>
+
+                    <div class="mt-16 w-full space-y-4">
+                      <button data-action="onboard-primary" class="group clip-chamfer w-full h-14 bg-[#E60000] text-white flex items-center justify-center gap-3 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+                        <span class="font-normal text-sm uppercase tracking-widest font-mono">Get Started</span>
+                        <iconify-icon icon="solar:arrow-right-linear" class="text-lg transition-transform duration-200 group-hover:translate-x-1" stroke-width="1.5"></iconify-icon>
+                      </button>
+                      <button data-action="onboard-secondary" class="group clip-chamfer w-full h-14 bg-transparent text-gray-400 border border-white/20 hover:border-[#E60000] hover:text-[#E60000] flex items-center justify-center gap-2 transition-colors duration-200 font-normal">
+                        <iconify-icon icon="solar:user-linear" class="text-lg" stroke-width="1.5"></iconify-icon>
+                        <span class="text-xs font-mono uppercase tracking-widest">Auth_Identity</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Screen 2 -->
+                  <div data-onboard="2" class="hidden flex-1 flex flex-col items-center justify-center text-center">
+                    <div class="relative w-32 h-32 flex items-center justify-center mb-10 mx-auto">
+                        <svg class="absolute inset-0 animate-ping opacity-40 text-[#E60000]" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="currentColor" stroke-width="1"></path>
+                        </svg>
+                        <svg class="relative z-10 w-full h-full text-[#1B2124]" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" fill="currentColor" stroke="#E60000" stroke-width="0.5"></path>
+                            <circle cx="12" cy="12" r="2" fill="#E60000"></circle>
+                        </svg>
+                    </div>
+
+                    <div class="text-2xl leading-snug font-normal tracking-tight text-white">
+                      Always listening.<br>Always helpful.
+                    </div>
+                    <div class="mt-4 text-sm text-gray-400 max-w-xs font-normal">
+                      Voice-first AI that understands context, manages tasks, and stays out of your way.
+                    </div>
+
+                    <div class="mt-10 flex flex-col items-center gap-3">
+                      <div class="flex items-end gap-2">
+                        <div class="w-1 h-4 bg-[#404040] rounded-none transform skew-x-12"></div>
+                        <div class="w-1 h-6 bg-[#E60000] rounded-none transform skew-x-12"></div>
+                        <div class="w-1 h-4 bg-[#404040] rounded-none transform skew-x-12"></div>
+                      </div>
+                      <div class="text-xs text-gray-500 font-mono tracking-widest uppercase mt-2">
+                        Speak: "Hey SeeIt"
+                      </div>
+                    </div>
+
+                    <div class="mt-auto w-full pb-6">
+                      <button data-action="onboard-primary" class="group clip-chamfer w-full h-14 bg-[#E60000] text-white flex items-center justify-center gap-3 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+                        <span class="font-normal text-sm uppercase tracking-widest font-mono">Next</span>
+                        <iconify-icon icon="solar:arrow-right-linear" class="text-lg transition-transform duration-200 group-hover:translate-x-1" stroke-width="1.5"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Screen 3 -->
+                  <div data-onboard="3" class="hidden flex-1 flex flex-col">
+                    <div class="mt-8 flex flex-col gap-2">
+                      <div class="w-2 h-2 bg-[#E60000] clip-hex"></div>
+                      <div class="text-3xl leading-snug font-normal tracking-tight text-white mt-2">
+                        Functionality Matrix
+                      </div>
+                      <div class="text-xs text-gray-500 font-mono uppercase tracking-widest mt-1">
+                        Built for builders
+                      </div>
+                    </div>
+
+                    <div class="mt-8 grid gap-4">
+                      <article class="clip-chamfer-lg bg-[#1B2124] border border-white/5 hover:border-[#E60000]/30 transition-colors p-5 relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-10 h-10 bg-[#E60000]/10 clip-hex translate-x-3 -translate-y-3 group-hover:bg-[#E60000]/20 transition-colors"></div>
+                        <div class="flex items-start gap-4">
+                          <div class="mt-0.5 clip-hex w-10 h-10 flex items-center justify-center bg-black border border-white/10 shrink-0">
+                            <iconify-icon icon="solar:terminal-linear" class="text-lg text-white" stroke-width="1.5"></iconify-icon>
+                          </div>
+                          <div class="min-w-0">
+                            <div class="text-xs font-mono tracking-widest uppercase text-white">Voice Commands</div>
+                            <div class="mt-2 text-xs text-gray-400 leading-relaxed font-mono">
+                              "Deploy to staging", "Read me the PR comments", "Set a timer for 25 min"
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+
+                      <article class="clip-chamfer-lg bg-[#1B2124] border border-white/5 hover:border-[#E60000]/30 transition-colors p-5 relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-10 h-10 bg-[#E60000]/10 clip-hex translate-x-3 -translate-y-3 group-hover:bg-[#E60000]/20 transition-colors"></div>
+                        <div class="flex items-start gap-4">
+                          <div class="mt-0.5 clip-hex w-10 h-10 flex items-center justify-center bg-black border border-white/10 shrink-0">
+                            <iconify-icon icon="solar:eye-linear" class="text-lg text-white" stroke-width="1.5"></iconify-icon>
+                          </div>
+                          <div class="min-w-0">
+                            <div class="text-xs font-mono tracking-widest uppercase text-white">Visual Context</div>
+                            <div class="mt-2 text-sm text-gray-400 leading-relaxed font-normal">
+                              Point your glasses at code, hardware, or whiteboards — SeeIt sees what you see
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+
+                      <article class="clip-chamfer-lg bg-[#1B2124] border border-white/5 hover:border-[#E60000]/30 transition-colors p-5 relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-10 h-10 bg-[#E60000]/10 clip-hex translate-x-3 -translate-y-3 group-hover:bg-[#E60000]/20 transition-colors"></div>
+                        <div class="flex items-start gap-4">
+                          <div class="mt-0.5 clip-hex w-10 h-10 flex items-center justify-center bg-black border border-white/10 shrink-0">
+                            <iconify-icon icon="solar:bell-linear" class="text-lg text-white" stroke-width="1.5"></iconify-icon>
+                          </div>
+                          <div class="min-w-0">
+                            <div class="text-xs font-mono tracking-widest uppercase text-white">Smart Alerts</div>
+                            <div class="mt-2 text-sm text-gray-400 leading-relaxed font-normal">
+                              Filtered notifications. Only what matters, when it matters.
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+                    </div>
+
+                    <div class="mt-auto pb-6">
+                      <button data-action="onboard-primary" class="group clip-chamfer w-full h-14 bg-[#E60000] text-white flex items-center justify-center gap-3 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+                        <span class="font-normal text-sm uppercase tracking-widest font-mono">Next</span>
+                        <iconify-icon icon="solar:arrow-right-linear" class="text-lg transition-transform duration-200 group-hover:translate-x-1" stroke-width="1.5"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Screen 4 -->
+                  <div data-onboard="4" class="hidden flex-1 flex flex-col">
+                    <div class="mt-8 flex flex-col gap-2">
+                      <div class="w-2 h-2 bg-[#E60000] clip-hex"></div>
+                      <div class="text-3xl leading-snug font-normal tracking-tight text-white mt-2">
+                        Control Gestures
+                      </div>
+                      <div class="text-xs text-gray-500 font-mono uppercase tracking-widest mt-1">
+                        No learning curve
+                      </div>
+                    </div>
+
+                    <div class="mt-12 flex-1 flex items-center justify-center">
+                      <!-- Geometric diagram -->
+                      <div class="relative w-full max-w-sm">
+                        <div class="mx-auto w-full clip-chamfer-lg bg-[#1B2124] border border-[#E60000]/30 p-6 shadow-[0_0_40px_rgba(230,0,0,0.1)]">
+                          <div class="relative h-48">
+                            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-56">
+                              <div class="h-px bg-white/40"></div>
+                              <div class="mt-10 h-px bg-[#E60000] w-48 mx-auto shadow-[0_0_10px_rgba(230,0,0,0.8)]"></div>
+                            </div>
+
+                            <div class="absolute left-2 top-2 flex items-center gap-3">
+                              <div class="clip-hex w-2.5 h-2.5 bg-white"></div>
+                              <span class="text-xs text-white font-mono uppercase tracking-widest">
+                                Tap → Wake
+                              </span>
+                            </div>
+
+                            <div class="absolute right-2 top-2 flex items-center gap-3">
+                              <div class="w-2.5 h-2.5 bg-white/50 transform rotate-45"></div>
+                              <span class="text-xs text-[#E5E5E5] font-mono uppercase tracking-widest">
+                                Swipe → Nxt
+                              </span>
+                            </div>
+
+                            <div class="absolute left-2 bottom-2 flex items-center gap-3">
+                              <div class="w-4 h-px bg-white/40"></div>
+                              <span class="text-xs text-[#D4D4D4] font-mono uppercase tracking-widest">
+                                Hold → Mute
+                              </span>
+                            </div>
+
+                            <div class="absolute right-2 bottom-2 flex items-center gap-3">
+                              <div class="flex gap-1"><div class="clip-hex w-2 h-2 bg-[#E60000]"></div><div class="clip-hex w-2 h-2 bg-[#E60000]"></div></div>
+                              <span class="text-xs text-[#E60000] font-mono uppercase tracking-widest">
+                                2x → Action
+                              </span>
+                            </div>
+                          </div>
+
+                          <div class="mt-6 pt-5 border-t border-[#E60000]/20 flex items-center justify-between text-xs font-mono uppercase tracking-widest text-gray-400">
+                            <div class="flex items-center gap-2">
+                              <iconify-icon icon="solar:volume-loud-linear" class="text-lg text-[#E60000]" stroke-width="1.5"></iconify-icon>
+                              <span>Haptics System</span>
+                            </div>
+                            <span class="text-[#E60000] px-2 py-0.5 bg-[#E60000]/10 border border-[#E60000]/30">Active</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="mt-auto pb-6">
+                      <button data-action="onboard-primary" class="group clip-chamfer w-full h-14 bg-[#E60000] text-white flex items-center justify-center gap-3 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+                        <span class="font-normal text-sm uppercase tracking-widest font-mono">Next</span>
+                        <iconify-icon icon="solar:arrow-right-linear" class="text-lg transition-transform duration-200 group-hover:translate-x-1" stroke-width="1.5"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Screen 5 -->
+                  <div data-onboard="5" class="hidden flex-1 flex flex-col">
+                    <div class="mt-8 flex flex-col gap-2">
+                      <div class="w-2 h-2 bg-[#E60000] clip-hex"></div>
+                      <div class="text-3xl leading-snug font-normal tracking-tight text-white mt-2">
+                        Pairing Sequence
+                      </div>
+                      <div class="text-xs text-gray-500 font-mono uppercase tracking-widest mt-1">
+                        Connect hardware
+                      </div>
+                    </div>
+
+                    <div class="mt-10 grid gap-5">
+                      <div class="clip-chamfer-lg bg-[#1B2124] border border-[#E60000]/30 p-6 relative overflow-hidden">
+                        <div class="flex items-center justify-between">
+                          <div class="flex items-center gap-4">
+                            <div class="clip-hex h-12 w-12 bg-black border border-[#E60000] flex items-center justify-center shrink-0">
+                              <iconify-icon icon="solar:bluetooth-linear" class="text-2xl text-[#E60000]" stroke-width="1.5"></iconify-icon>
+                            </div>
+                            <div>
+                              <div class="text-sm font-mono tracking-widest uppercase text-white">Bluetooth</div>
+                              <div class="mt-1 text-xs text-gray-400 font-mono uppercase">Scan Protocol</div>
+                            </div>
+                          </div>
+                          <button data-action="pair" class="clip-chamfer h-10 px-4 flex items-center justify-center gap-2 bg-[#E60000]/10 hover:bg-[#E60000]/20 border border-[#E60000]/50 hover:border-[#E60000] text-[#E60000] text-xs font-mono tracking-widest uppercase transition-colors">
+                            <iconify-icon icon="solar:minimalistic-magnifer-linear" class="text-base" stroke-width="1.5"></iconify-icon>
+                            Init
+                          </button>
+                        </div>
+
+                        <div class="mt-6 border-t border-white/10 pt-5">
+                          <div class="flex items-center justify-between text-xs font-mono uppercase tracking-widest text-gray-500">
+                            <span>Sys_Status</span>
+                            <span data-pair-status class="text-white">
+                              Offline
+                            </span>
+                          </div>
+                          <div class="mt-4 h-2 clip-chamfer-sm bg-black border border-white/10 overflow-hidden relative">
+                            <div data-pair-progress class="absolute top-0 left-0 h-full w-0 bg-[#E60000] transition-all duration-700"></div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="clip-chamfer-lg bg-[#1B2124] border border-white/5 p-6">
+                        <div class="flex items-start gap-4">
+                          <div class="clip-hex mt-0.5 w-8 h-8 flex items-center justify-center bg-white/5 border border-white/10 shrink-0">
+                             <iconify-icon icon="solar:shield-check-linear" class="text-base text-white" stroke-width="1.5"></iconify-icon>
+                          </div>
+                          <div class="min-w-0">
+                            <div class="text-sm font-mono tracking-widest uppercase text-white">Private By Design</div>
+                            <div class="mt-2 text-xs text-gray-400 leading-relaxed font-mono">
+                              Intent processing occurs locally. Cloud sync requires explicit auth.
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="mt-auto pb-6 space-y-5">
+                      <button data-action="finish-onboarding" class="group clip-chamfer w-full h-14 bg-[#E60000] text-white flex items-center justify-center gap-3 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100" disabled>
+                        <span class="font-normal text-sm uppercase tracking-widest font-mono">Finalize</span>
+                      </button>
+                      <button data-action="skip-pair" class="group w-full flex items-center justify-center gap-2 text-xs font-mono uppercase tracking-widest text-gray-500 hover:text-[#E60000] transition-colors">
+                        Bypass
+                        <iconify-icon icon="solar:alt-arrow-right-linear" class="text-sm" stroke-width="1.5"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Onboarding footer (dots) -->
+              <div class="px-5 pb-8">
+                <div class="flex items-center justify-center gap-4" aria-label="Onboarding progress">
+                  <button class="clip-hex h-3 w-3 bg-[#E60000]" data-dot="1" aria-label="Go to step 1"></button>
+                  <button class="clip-hex h-3 w-3 bg-white/15 hover:bg-white/40 transition-colors" data-dot="2" aria-label="Go to step 2"></button>
+                  <button class="clip-hex h-3 w-3 bg-white/15 hover:bg-white/40 transition-colors" data-dot="3" aria-label="Go to step 3"></button>
+                  <button class="clip-hex h-3 w-3 bg-white/15 hover:bg-white/40 transition-colors" data-dot="4" aria-label="Go to step 4"></button>
+                  <button class="clip-hex h-3 w-3 bg-white/15 hover:bg-white/40 transition-colors" data-dot="5" aria-label="Go to step 5"></button>
+                </div>
+              </div>
+            </section>
+
+            <!-- HOME -->
+            <section id="view-home" class="hidden absolute inset-0 z-10">
+              <div class="h-full flex flex-col">
+                <!-- Header -->
+                <header class="px-5 pt-4">
+                  <div class="mt-6 flex items-start justify-between gap-3">
+                    <div class="min-w-0 flex flex-col gap-1">
+                      <div class="w-2 h-2 bg-[#E60000] clip-hex"></div>
+                      <div class="text-xs text-[#E60000] font-mono uppercase tracking-widest mt-2">System_Active</div>
+                      <div class="text-3xl leading-snug font-normal tracking-tight text-white truncate mt-1">
+                        SeeIt Glass
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 mt-2">
+                      <button data-action="open-settings" class="clip-hex h-12 w-12 flex items-center justify-center bg-[#1B2124] border border-white/10 hover:border-[#E60000] transition-colors text-white hover:text-[#E60000]" aria-label="Open settings">
+                        <iconify-icon icon="solar:settings-linear" class="text-xl" style="color: currentColor;" stroke-width="1.5"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="mt-8 clip-chamfer-lg bg-[#1B2124] border border-[#E60000]/20 p-5 hover:border-[#E60000]/40 transition-colors shadow-[0_0_20px_rgba(230,0,0,0.05)]">
+                    <div class="flex items-center justify-between">
+                      <div class="flex items-center gap-4">
+                        <div class="clip-hex h-12 w-12 bg-black border border-[#E60000] flex items-center justify-center">
+                          <iconify-icon icon="solar:microphone-3-linear" class="text-xl text-[#E60000]" stroke-width="1.5"></iconify-icon>
+                        </div>
+                        <div class="min-w-0">
+                          <div class="text-sm font-mono tracking-widest uppercase text-white">Ask SeeIt</div>
+                          <div class="text-xs text-gray-500 font-mono uppercase mt-1">Audio Protocol</div>
+                        </div>
+                      </div>
+
+                      <button data-action="hold-to-talk" class="clip-chamfer h-10 px-4 flex items-center gap-3 bg-[#E60000] text-white text-xs font-mono tracking-widest uppercase active:scale-[0.96] transition-transform" aria-label="Hold to talk">
+                        Rec
+                        <div class="w-2 h-2 bg-white rounded-full animate-pulse"></div>
+                      </button>
+                    </div>
+
+                    <div class="mt-5 border-t border-white/10 pt-4 flex items-center gap-2">
+                      <span class="text-xs px-3 py-1.5 bg-black border border-white/5 text-gray-400 font-mono tracking-widest uppercase clip-chamfer-sm">
+                        > Summarize agenda
+                      </span>
+                    </div>
+                  </div>
+                </header>
+
+                <!-- Cards -->
+                <div class="px-5 mt-6 space-y-5 overflow-auto pb-32">
+                  <article class="clip-chamfer-lg bg-[#1B2124] border border-white/5 p-5 relative group hover:border-[#E60000]/30 transition-colors">
+                    <div class="absolute top-0 right-0 w-10 h-10 bg-[#E60000]/5 clip-hex translate-x-3 -translate-y-3 group-hover:bg-[#E60000]/10 transition-colors"></div>
+                    <div class="flex items-start justify-between gap-3 relative z-10">
+                      <div class="min-w-0">
+                        <div class="text-sm font-mono tracking-widest uppercase text-white">Daily Agenda</div>
+                        <div class="mt-1 text-xs text-gray-500 font-mono uppercase">
+                          Focus blocks & meetings
+                        </div>
+                      </div>
+                      <div class="clip-hex w-10 h-10 flex items-center justify-center bg-black border border-white/10">
+                        <iconify-icon icon="solar:calendar-linear" class="text-lg text-[#E60000]" stroke-width="1.5"></iconify-icon>
+                      </div>
+                    </div>
+                    <div class="mt-5 grid gap-3 relative z-10">
+                      <div class="flex items-center justify-between clip-chamfer-sm bg-black border border-white/5 px-4 py-3">
+                        <div class="flex items-center gap-3">
+                          <iconify-icon icon="solar:users-group-rounded-linear" class="text-base text-gray-500" stroke-width="1.5"></iconify-icon>
+                          <div class="text-xs text-white font-mono uppercase tracking-widest">Standup</div>
+                        </div>
+                        <div class="text-xs text-[#E60000] font-mono tracking-widest">10:00</div>
+                      </div>
+                      <div class="flex items-center justify-between clip-chamfer-sm bg-black border border-white/5 px-4 py-3">
+                        <div class="flex items-center gap-3">
+                          <iconify-icon icon="solar:pen-new-square-linear" class="text-base text-gray-500" stroke-width="1.5"></iconify-icon>
+                          <div class="text-xs text-white font-mono uppercase tracking-widest">Design Rvw</div>
+                        </div>
+                        <div class="text-xs text-[#E60000] font-mono tracking-widest">14:30</div>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="clip-chamfer-lg bg-[#1B2124] border border-white/5 p-5 group hover:border-[#E60000]/30 transition-colors">
+                    <div class="flex items-start justify-between gap-3">
+                      <div class="min-w-0">
+                        <div class="text-sm font-mono tracking-widest uppercase text-white">Quick Actions</div>
+                        <div class="mt-1 text-xs text-gray-500 font-mono uppercase">One tap triggers</div>
+                      </div>
+                      <div class="clip-hex w-10 h-10 flex items-center justify-center bg-black border border-white/10">
+                         <iconify-icon icon="solar:bolt-linear" class="text-lg text-[#E60000]" stroke-width="1.5"></iconify-icon>
+                      </div>
+                    </div>
+
+                    <div class="mt-5 grid grid-cols-2 gap-4">
+                      <button data-action="qa-timer" class="clip-chamfer bg-black border border-white/5 p-4 text-left hover:border-[#E60000] hover:bg-[#E60000]/5 transition-all flex flex-col justify-between h-20 group/btn">
+                        <div class="flex items-center justify-between w-full">
+                          <div class="text-xs text-gray-500 font-mono uppercase tracking-widest group-hover/btn:text-white transition-colors">Timer</div>
+                          <iconify-icon icon="solar:stopwatch-linear" class="text-base text-gray-500 group-hover/btn:text-[#E60000] transition-colors" stroke-width="1.5"></iconify-icon>
+                        </div>
+                        <div class="text-sm font-mono tracking-widest text-white">25:00</div>
+                      </button>
+                      <button data-action="qa-note" class="clip-chamfer bg-black border border-white/5 p-4 text-left hover:border-[#E60000] hover:bg-[#E60000]/5 transition-all flex flex-col justify-between h-20 group/btn">
+                        <div class="flex items-center justify-between w-full">
+                          <div class="text-xs text-gray-500 font-mono uppercase tracking-widest group-hover/btn:text-white transition-colors">Note</div>
+                          <iconify-icon icon="solar:document-add-linear" class="text-base text-gray-500 group-hover/btn:text-[#E60000] transition-colors" stroke-width="1.5"></iconify-icon>
+                        </div>
+                        <div class="text-xs font-mono tracking-widest text-white uppercase mt-1">Capture</div>
+                      </button>
+                      <button data-action="qa-scan" class="clip-chamfer bg-black border border-white/5 p-4 text-left hover:border-[#E60000] hover:bg-[#E60000]/5 transition-all flex flex-col justify-between h-20 group/btn">
+                        <div class="flex items-center justify-between w-full">
+                          <div class="text-xs text-gray-500 font-mono uppercase tracking-widest group-hover/btn:text-white transition-colors">Scan</div>
+                          <iconify-icon icon="solar:scanner-linear" class="text-base text-gray-500 group-hover/btn:text-[#E60000] transition-colors" stroke-width="1.5"></iconify-icon>
+                        </div>
+                        <div class="text-xs font-mono tracking-widest text-white uppercase mt-1">Read</div>
+                      </button>
+                      <button data-action="qa-dnd" class="clip-chamfer bg-black border border-white/5 p-4 text-left hover:border-[#E60000] hover:bg-[#E60000]/5 transition-all flex flex-col justify-between h-20 group/btn">
+                        <div class="flex items-center justify-between w-full">
+                          <div class="text-xs text-gray-500 font-mono uppercase tracking-widest group-hover/btn:text-white transition-colors">Focus</div>
+                          <iconify-icon icon="solar:moon-sleep-linear" class="text-base text-gray-500 group-hover/btn:text-[#E60000] transition-colors" stroke-width="1.5"></iconify-icon>
+                        </div>
+                        <div class="text-xs font-mono tracking-widest text-white uppercase mt-1">DND_Mode</div>
+                      </button>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </section>
+
+            <!-- ASSISTANT -->
+            <section id="view-assistant" class="hidden absolute inset-0 z-10">
+              <div class="h-full flex flex-col">
+                <header class="px-5 pt-4">
+                  <div class="mt-6 flex items-center justify-between">
+                    <button data-action="back-home" class="clip-hex h-12 w-12 flex items-center justify-center bg-[#1B2124] border border-[#E60000]/30 text-white hover:border-[#E60000] hover:bg-[#E60000]/10 transition-colors" aria-label="Back">
+                      <iconify-icon icon="solar:arrow-left-linear" class="text-xl" style="color: currentColor;" stroke-width="2"></iconify-icon>
+                    </button>
+                    <div class="text-xs text-[#E60000] font-mono uppercase tracking-widest border-b border-[#E60000] pb-1">
+                      Console_Active
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <button data-action="open-history" class="clip-hex h-12 w-12 flex items-center justify-center bg-[#1B2124] border border-white/10 text-white hover:border-[#E60000] hover:text-[#E60000] transition-colors" aria-label="Chat History">
+                        <iconify-icon icon="solar:history-linear" class="text-xl" style="color: currentColor;" stroke-width="1.5"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="mt-8 clip-chamfer-lg bg-[#1B2124] border border-white/5 p-5 flex items-start gap-4 shadow-lg shadow-black/50">
+                    <div class="clip-hex h-12 w-12 bg-black border border-[#E60000] flex items-center justify-center shrink-0">
+                      <iconify-icon icon="solar:stars-linear" class="text-xl text-[#E60000]" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <div class="min-w-0">
+                      <div class="text-sm font-mono tracking-widest uppercase text-white">Input Query</div>
+                      <div class="mt-2 text-xs text-gray-400 font-mono uppercase leading-relaxed">System ready for commands</div>
+                    </div>
+                  </div>
+                </header>
+
+                <div id="chat" class="flex-1 overflow-auto px-5 mt-6 pb-32 space-y-6" aria-live="polite">
+                  <div class="flex gap-4">
+                    <div class="clip-hex h-10 w-10 bg-black border border-[#E60000] flex items-center justify-center shrink-0">
+                      <iconify-icon icon="solar:stars-linear" class="text-lg text-[#E60000]" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <div class="max-w-[17rem] clip-chamfer-sm bg-[#1B2124] border border-white/5 p-4 shadow-md">
+                      <div class="text-sm text-white leading-relaxed font-normal">
+                        I can summarize your day, create tasks, or explain what you're looking at. What should we do?
+                      </div>
+                      <div class="mt-3 text-xs text-[#E60000] font-mono tracking-widest uppercase">
+                        SYS // 09:41
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="flex justify-end">
+                    <div class="max-w-[17rem] clip-chamfer-sm bg-[#E60000]/10 border border-[#E60000]/40 p-4 text-right shadow-md">
+                      <div class="text-sm text-white leading-relaxed font-normal">
+                        Create a focus timer for 25 minutes.
+                      </div>
+                      <div class="mt-3 text-xs text-[#E60000]/70 font-mono tracking-widest uppercase">
+                        USR // 09:41
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="flex gap-4">
+                    <div class="clip-hex h-10 w-10 bg-black border border-[#E60000] flex items-center justify-center shrink-0">
+                      <iconify-icon icon="solar:stars-linear" class="text-lg text-[#E60000]" stroke-width="1.5"></iconify-icon>
+                    </div>
+                    <div class="max-w-[17rem] clip-chamfer-sm bg-[#1B2124] border border-white/5 p-4 shadow-md">
+                      <div class="text-sm text-white leading-relaxed font-normal">
+                        Done. Focus timer started: <span class="text-[#E60000] font-mono">25:00</span>. Want a gentle reminder at the end?
+                      </div>
+                      <div class="mt-3 text-xs text-[#E60000] font-mono tracking-widest uppercase">
+                        SYS // 09:41
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Composer -->
+                <form id="composer" class="absolute bottom-0 left-0 right-0 px-5 pb-6 z-10" aria-label="Chat composer">
+                  <div class="clip-chamfer-lg bg-[#050505]/95 backdrop-blur-md border border-white/10 p-3 shadow-[0_-20px_30px_rgba(0,0,0,0.8)]">
+                    <div class="flex items-center gap-3">
+                      <label class="sr-only" for="message">Command Input</label>
+                      <input id="message" name="message" autocomplete="off" placeholder="Enter command..." class="flex-1 h-12 px-4 clip-chamfer-sm bg-black border border-white/10 text-sm font-mono tracking-widest text-white placeholder:text-gray-600 outline-none focus:border-[#E60000] transition-colors" />
+                      <button type="submit" class="h-12 w-12 clip-hex bg-[#E60000] text-white flex items-center justify-center active:scale-95 transition-transform hover:bg-white hover:text-[#E60000]" aria-label="Send">
+                        <iconify-icon icon="solar:arrow-up-linear" class="text-xl" style="color: currentColor;" stroke-width="1.5"></iconify-icon>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </section>
+
+            <!-- TASKS -->
+            <section id="view-tasks" class="hidden absolute inset-0 z-10">
+              <div class="h-full flex flex-col">
+                <header class="px-5 pt-4">
+                  <div class="mt-6 flex items-center justify-between">
+                    <button data-action="back-home" class="clip-hex h-12 w-12 flex items-center justify-center bg-[#1B2124] border border-[#E60000]/30 text-white hover:border-[#E60000] hover:bg-[#E60000]/10 transition-colors" aria-label="Back">
+                      <iconify-icon icon="solar:arrow-left-linear" class="text-xl" style="color: currentColor;" stroke-width="2"></iconify-icon>
+                    </button>
+                    <div class="text-xs text-[#E60000] font-mono uppercase tracking-widest border-b border-[#E60000] pb-1">
+                      Tasks_Matrix
+                    </div>
+                    <button data-action="add-task" class="clip-hex h-12 w-12 flex items-center justify-center bg-[#1B2124] border border-white/10 text-white hover:border-[#E60000] hover:text-[#E60000] transition-colors" aria-label="Add task">
+                      <iconify-icon icon="solar:add-circle-linear" class="text-xl" style="color: currentColor;" stroke-width="1.5"></iconify-icon>
+                    </button>
+                  </div>
+
+                  <div class="mt-8 clip-chamfer-lg bg-[#1B2124] border border-white/5 p-5 flex items-start gap-4 shadow-lg shadow-black/50">
+                    <div class="clip-hex h-12 w-12 bg-black border border-[#E60000] flex items-center justify-center shrink-0">
+                       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="text-[#E60000]">
+                            <path d="M4 14V17L12 21L20 17V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M12 3V15M12 15L16 11M12 15L8 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                      <div class="text-sm font-mono tracking-widest uppercase text-white">Focus Queue</div>
+                      <div class="mt-2 text-xs text-gray-400 font-mono uppercase leading-relaxed">Heavyweight results</div>
+                    </div>
+                  </div>
+                </header>
+
+                <div class="flex-1 overflow-auto px-5 mt-6 pb-32 space-y-4">
+                  <div class="clip-chamfer-sm bg-[#1B2124] border border-white/5 p-4 hover:border-[#E60000]/40 transition-colors group">
+                    <div class="flex items-center justify-between gap-3">
+                      <label class="relative flex items-center gap-4 min-w-0 cursor-pointer select-none w-full">
+                        <input type="checkbox" class="peer hidden" />
+                        <!-- Hex Checkbox -->
+                        <div class="relative w-7 h-7 shrink-0 flex items-center justify-center">
+                            <svg class="w-7 h-7 transition-all duration-300 peer-checked:[&>path]:fill-[#E60000] peer-checked:[&>path]:stroke-[#E60000]" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="#555" stroke-width="1.5" class="transition-all duration-300 group-hover:stroke-white/50"></path>
+                            </svg>
+                            <svg class="absolute w-4 h-4 text-white opacity-0 scale-50 transition-all duration-300 peer-checked:opacity-100 peer-checked:scale-100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <span class="text-sm text-white font-mono tracking-wider truncate peer-checked:text-gray-600 peer-checked:line-through transition-colors">Review PR #1842</span>
+                      </label>
+                      <span class="text-xs text-[#E60000] font-mono tracking-widest shrink-0">
+                        20M
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="clip-chamfer-sm bg-[#1B2124] border border-white/5 p-4 hover:border-[#E60000]/40 transition-colors group">
+                    <div class="flex items-center justify-between gap-3">
+                      <label class="relative flex items-center gap-4 min-w-0 cursor-pointer select-none w-full">
+                        <input type="checkbox" class="peer hidden" />
+                        <!-- Hex Checkbox -->
+                        <div class="relative w-7 h-7 shrink-0 flex items-center justify-center">
+                            <svg class="w-7 h-7 transition-all duration-300 peer-checked:[&>path]:fill-[#E60000] peer-checked:[&>path]:stroke-[#E60000]" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="#555" stroke-width="1.5" class="transition-all duration-300 group-hover:stroke-white/50"></path>
+                            </svg>
+                            <svg class="absolute w-4 h-4 text-white opacity-0 scale-50 transition-all duration-300 peer-checked:opacity-100 peer-checked:scale-100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <span class="text-sm text-white font-mono tracking-wider truncate peer-checked:text-gray-600 peer-checked:line-through transition-colors">Write release notes</span>
+                      </label>
+                      <span class="text-xs text-[#E60000] font-mono tracking-widest shrink-0">
+                        45M
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="clip-chamfer-sm bg-[#1B2124] border border-white/5 p-4 hover:border-[#E60000]/40 transition-colors group">
+                    <div class="flex items-center justify-between gap-3">
+                      <label class="relative flex items-center gap-4 min-w-0 cursor-pointer select-none w-full">
+                        <input type="checkbox" class="peer hidden" />
+                        <!-- Hex Checkbox -->
+                        <div class="relative w-7 h-7 shrink-0 flex items-center justify-center">
+                            <svg class="w-7 h-7 transition-all duration-300 peer-checked:[&>path]:fill-[#E60000] peer-checked:[&>path]:stroke-[#E60000]" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="#555" stroke-width="1.5" class="transition-all duration-300 group-hover:stroke-white/50"></path>
+                            </svg>
+                            <svg class="absolute w-4 h-4 text-white opacity-0 scale-50 transition-all duration-300 peer-checked:opacity-100 peer-checked:scale-100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <span class="text-sm text-white font-mono tracking-wider truncate peer-checked:text-gray-600 peer-checked:line-through transition-colors">Deploy core service</span>
+                      </label>
+                      <span class="text-xs text-[#E60000] font-mono tracking-widest shrink-0">
+                        10M
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Bottom nav (Visible on Home, Assistant, Tasks) -->
+            <nav id="bottom-nav" class="hidden absolute bottom-0 left-0 right-0 px-5 pb-6 z-20">
+              <div class="clip-chamfer-lg bg-[#050505]/95 backdrop-blur-md border border-white/10 p-2 shadow-[0_-20px_30px_rgba(0,0,0,0.8)]">
+                <div class="grid grid-cols-3 gap-2">
+                  <button data-tab="home" class="h-12 clip-chamfer bg-[#E60000]/10 border border-[#E60000] flex items-center justify-center transition-colors text-[#E60000]" aria-label="Home">
+                    <!-- HexOS SVG Dashboard -->
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="currentColor">
+                        <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+                        <path d="M12 12L12 2M12 12L20.66 7M12 12L3.34 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                    </svg>
+                  </button>
+                  <button data-tab="assistant" class="h-12 clip-chamfer bg-[#1B2124] border border-white/5 hover:border-[#E60000]/50 flex items-center justify-center transition-colors text-gray-500 hover:text-white" aria-label="Assistant">
+                    <iconify-icon icon="solar:chat-round-line-linear" class="text-2xl" stroke-width="1.5"></iconify-icon>
+                  </button>
+                  <button data-tab="tasks" class="h-12 clip-chamfer bg-[#1B2124] border border-white/5 hover:border-[#E60000]/50 flex items-center justify-center transition-colors text-gray-500 hover:text-white" aria-label="Tasks">
+                    <!-- HexOS style tasks icon approximation -->
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="currentColor">
+                         <path d="M8 12L5 13.5V16.5L8 18L11 16.5V13.5L8 12Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+                         <path d="M14 15L20 15M14 11L20 11M14 19L20 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </nav>
+          </main>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const views = {
+        onboarding: document.getElementById('view-onboarding'),
+        home: document.getElementById('view-home'),
+        assistant: document.getElementById('view-assistant'),
+        tasks: document.getElementById('view-tasks')
+      };
+      const bottomNav = document.getElementById('bottom-nav');
+
+      // Helper to set active nav tab
+      const setActiveNav = (tabId) => {
+        document.querySelectorAll('[data-tab]').forEach(btn => {
+          if(btn.getAttribute('data-tab') === tabId) {
+            btn.className = "h-12 clip-chamfer bg-[#E60000]/10 border border-[#E60000] flex items-center justify-center transition-colors text-[#E60000]";
+          } else {
+            btn.className = "h-12 clip-chamfer bg-[#1B2124] border border-white/5 hover:border-[#E60000]/50 flex items-center justify-center transition-colors text-gray-500 hover:text-white";
+          }
+        });
+      };
+
+      // Navigation handler
+      document.querySelectorAll('[data-tab]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const tab = e.currentTarget.getAttribute('data-tab');
+          Object.values(views).forEach(v => v.classList.add('hidden'));
+          views[tab].classList.remove('hidden');
+          setActiveNav(tab);
+        });
+      });
+
+      // Back buttons in Assistant/Tasks -> go to Home
+      document.querySelectorAll('[data-action="back-home"]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          Object.values(views).forEach(v => v.classList.add('hidden'));
+          views.home.classList.remove('hidden');
+          setActiveNav('home');
+        });
+      });
+
+      // Quick actions open assistant
+      document.querySelectorAll('[data-action^="qa-"]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          Object.values(views).forEach(v => v.classList.add('hidden'));
+          views.assistant.classList.remove('hidden');
+          setActiveNav('assistant');
+        });
+      });
+
+      // Onboarding Flow
+      let onboardStep = 1;
+      document.querySelectorAll('[data-action="onboard-primary"]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelector(`[data-onboard="${onboardStep}"]`).classList.add('hidden');
+          onboardStep++;
+          if(onboardStep <= 5) {
+             document.querySelector(`[data-onboard="${onboardStep}"]`).classList.remove('hidden');
+             
+             // Auto-pair simulation on step 5
+             if(onboardStep === 5) {
+                 setTimeout(() => {
+                     const progress = document.querySelector('[data-pair-progress]');
+                     if(progress) progress.style.width = '100%';
+                     setTimeout(() => {
+                         const status = document.querySelector('[data-pair-status]');
+                         if(status) {
+                             status.textContent = 'Online';
+                             status.classList.replace('text-white', 'text-[#E60000]');
+                         }
+                         const finishBtn = document.querySelector('[data-action="finish-onboarding"]');
+                         if(finishBtn) finishBtn.removeAttribute('disabled');
+                     }, 700);
+                 }, 500);
+             }
+          }
+        });
+      });
+
+      // Finish Onboarding
+      const finishOnboarding = () => {
+          views.onboarding.classList.add('hidden');
+          views.home.classList.remove('hidden');
+          bottomNav.classList.remove('hidden');
+          setActiveNav('home');
+      };
+
+      document.querySelector('[data-action="finish-onboarding"]')?.addEventListener('click', finishOnboarding);
+      document.querySelector('[data-action="skip-pair"]')?.addEventListener('click', finishOnboarding);
+    });
+  </script>
+</body>
+</html>

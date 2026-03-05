@@ -1,0 +1,36 @@
+PODS:
+  - FMDB (2.7.12):
+    - FMDB/standard (= 2.7.12)
+  - FMDB/Core (2.7.12)
+  - FMDB/standard (2.7.12):
+    - FMDB/Core
+  - LiveKitClient (2.0.18):
+    - LiveKitWebRTC (= 125.6422.11)
+    - Logging
+    - SwiftProtobuf
+  - LiveKitWebRTC (125.6422.11)
+  - Logging (1.4.0)
+  - SwiftProtobuf (1.33.3)
+
+DEPENDENCIES:
+  - FMDB
+  - LiveKitClient (~> 2.0)
+
+SPEC REPOS:
+  trunk:
+    - FMDB
+    - LiveKitClient
+    - LiveKitWebRTC
+    - Logging
+    - SwiftProtobuf
+
+SPEC CHECKSUMS:
+  FMDB: 728731dd336af3936ce00f91d9d8495f5718a0e6
+  LiveKitClient: 051bd7a7562c12df4dc0fca5ff70a414a2c11eaf
+  LiveKitWebRTC: fd39d4e51ea51db3367f98c8c82cbf33e50b88c2
+  Logging: beeb016c9c80cf77042d62e83495816847ef108b
+  SwiftProtobuf: e1b437c8e31a4c5577b643249a0bb62ed4f02153
+
+PODFILE CHECKSUM: 24a3283c9b13e18bc306e736a8182802e84ad0b7
+
+COCOAPODS: 1.16.2
